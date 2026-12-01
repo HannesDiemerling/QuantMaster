@@ -1,6 +1,6 @@
 # Übersicht Gruppe hannes, Sitzung 04
 
-Prüfstand: Version 1 der Sollwerte. Abgaben: 16.
+Prüfstand: Version 1 der Sollwerte. Abgaben: 18.
 
 | Kennziffer | Richtig | Falsch | Fehlt | Nicht lesbar | Freitext | Eingang | Fassung | Konto | Hinweise |
 |---|---:|---:|---:|---:|---|---|---:|---|---|
@@ -12,12 +12,14 @@ Prüfstand: Version 1 der Sollwerte. Abgaben: 16.
 | 261831013 | 12 | 0 | 0 | 0 | 1/1 | 25.11.2026, 12:01 | 1 | MiriamLebert |   |
 | 261831018 | 11 | 1 | 0 | 0 | 1/1 | 25.11.2026, 13:02 | 1 | Tommytrn02 |   |
 | 261831031 | 12 | 0 | 0 | 0 | 1/1 | 25.11.2026, 11:59 | 6 | janinakilian |   |
+| 261831036 | 11 | 1 | 0 | 0 | 1/1 | 01.12.2026, 17:28 (nach dem Sitzungstag) | 1 | Lehrperson |   |
 | 261831037 | 12 | 0 | 0 | 0 | 1/1 | 25.11.2026, 12:43 | 1 | lisasophierabe |   |
 | 310 | 11 | 0 | 0 | 1 | 1/1 | 25.11.2026, 12:47 | 1 | Siahmardy | über Konto zugeordnet zu 31030 |
 | 31005 | 12 | 0 | 0 | 0 | 1/1 | 19.11.2026, 12:49 | 1 | claudiabirkle | über Konto zugeordnet zu 261831005 |
 | 31009 | 12 | 0 | 0 | 0 | 1/1 | 19.11.2026, 12:48 | 1 | mialudwig |   |
 | 31014 | 12 | 0 | 0 | 0 | 1/1 | 25.11.2026, 11:54 | 1 | la03-m | über Konto zugeordnet zu 261831014 |
 | 817 | 10 | 2 | 0 | 0 | 1/1 | 25.11.2026, 12:34 | 1 | svenjaschmidt1312 | über Konto zugeordnet zu 261831017 |
+| 831004 | 12 | 0 | 0 | 0 | 1/1 | 01.12.2026, 17:28 (nach dem Sitzungstag) | 1 | Lehrperson |   |
 | 831007 | 12 | 0 | 0 | 0 | 1/1 | 25.11.2026, 12:02 | 1 | chiaralorenzhmu07 |   |
 | 831015 | 12 | 0 | 0 | 0 | 1/1 | 25.11.2026, 12:05 | 1 | Mrmcmg | über Konto zugeordnet zu 31015 |
 
@@ -35,29 +37,31 @@ Prüfstand: Version 1 der Sollwerte. Abgaben: 16.
 | 261831013 | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | T |
 | 261831018 | ✗ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | T |
 | 261831031 | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | T |
+| 261831036 | ✗ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | T |
 | 261831037 | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | T |
 | 310 | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ? | ✓ | ✓ | ✓ | ✓ | T |
 | 31005 | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | T |
 | 31009 | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | T |
 | 31014 | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | T |
 | 817 | ✗ | ✗ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | T |
+| 831004 | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | T |
 | 831007 | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | T |
 | 831015 | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | T |
 
 | Feld | Frage | Treffer |
 |---|---|---|
-| S04-1 | r in Deinem eigenen Seed-Datensatz (E&#95;mean × O&#95;mean, 2 Nachkommastell… | 12 von 16 |
-| S04-2 | Gepoolter Effekt (Fisher-z, Random Effects) | 14 von 16 |
-| S04-3 | 95 %-KI des gepoolten Effekts &#91;untere, obere&#93; | 14 von 16 |
-| S04-4 | I² (in %) | 16 von 16 |
-| S04-5 | Modell A: R² | 14 von 16 |
-| S04-6 | Modell A: F | 14 von 16 |
-| S04-7 | Modell A: p | 14 von 16 |
-| S04-8 | Modell A: stärkster Prädiktor (Variable + β) | 13 von 16 |
-| S04-9 | Modell A: größter VIF | 14 von 16 |
-| S04-10 | Modell B: R² | 16 von 16 |
-| S04-11 | Moderation: b der Interaktion E&#95;c &#42; G&#95;c | 14 von 16 |
-| S04-12 | Moderation: p der Interaktion | 14 von 16 |
+| S04-1 | r in Deinem eigenen Seed-Datensatz (E&#95;mean × O&#95;mean, 2 Nachkommastell… | 13 von 18 |
+| S04-2 | Gepoolter Effekt (Fisher-z, Random Effects) | 16 von 18 |
+| S04-3 | 95 %-KI des gepoolten Effekts &#91;untere, obere&#93; | 16 von 18 |
+| S04-4 | I² (in %) | 18 von 18 |
+| S04-5 | Modell A: R² | 16 von 18 |
+| S04-6 | Modell A: F | 16 von 18 |
+| S04-7 | Modell A: p | 16 von 18 |
+| S04-8 | Modell A: stärkster Prädiktor (Variable + β) | 15 von 18 |
+| S04-9 | Modell A: größter VIF | 16 von 18 |
+| S04-10 | Modell B: R² | 18 von 18 |
+| S04-11 | Moderation: b der Interaktion E&#95;c &#42; G&#95;c | 16 von 18 |
+| S04-12 | Moderation: p der Interaktion | 16 von 18 |
 
 ## Details je Kennziffer
 
@@ -225,6 +229,26 @@ Abgegebene Werte je Feld, so wie sie verstanden wurden. Ein Klick klappt die Zei
 
 </details>
 
+<details><summary><b>261831036</b>: 11 von 12 richtig</summary>
+
+| Feld | Frage | Abgabe | Ergebnis |
+|---|---|---|---|
+| S04-1 | r in Deinem eigenen Seed-Datensatz (E&#95;mean × O&#95;mean, 2 Nach… | 0.62 | ✗ falsch |
+| S04-2 | Gepoolter Effekt (Fisher-z, Random Effects) | 0.32 | ✓ richtig |
+| S04-3 | 95 %-KI des gepoolten Effekts &#91;untere, obere&#93; | &#91;0.02, 0.61&#93; | ✓ richtig |
+| S04-4 | I² (in %) | 26.9 | ✓ richtig |
+| S04-5 | Modell A: R² | 0.13 | ✓ richtig |
+| S04-6 | Modell A: F | 3.80 | ✓ richtig |
+| S04-7 | Modell A: p | 0.006 | ✓ richtig |
+| S04-8 | Modell A: stärkster Prädiktor (Variable + β) | G 0.32 | ✓ richtig |
+| S04-9 | Modell A: größter VIF | 1.43 | ✓ richtig |
+| S04-10 | Modell B: R² | 0.02 | ✓ richtig |
+| S04-11 | Moderation: b der Interaktion E&#95;c &#42; G&#95;c | 0.01 | ✓ richtig |
+| S04-12 | Moderation: p der Interaktion | 0.871 | ✓ richtig |
+| S04-13 | Ein Satz: Warum findet Modell B (fast) nichts? | Es kann kein Zusammenhang zwischen Geschlecht, Alter und Bildungsgrad gefunden werden | liest Deine Lehrperson |
+
+</details>
+
 <details><summary><b>261831037</b>: 12 von 12 richtig</summary>
 
 | Feld | Frage | Abgabe | Ergebnis |
@@ -350,6 +374,26 @@ Abgegebene Werte je Feld, so wie sie verstanden wurden. Ein Klick klappt die Zei
 | S04-13 | Ein Satz: Warum findet Modell B (fast) nichts? | Es besteht kein Zusammenhang zwischen den Skalen (Alter, geschlecht und Bildungsgrad) und N&#95;mean | liest Deine Lehrperson |
 
 - Die Kennziffer im Dateinamen steht nicht im Stand Deiner Gruppe. Über Dein GitHub-Konto gehört zu Dir die Kennziffer 261831017, darüber wurde Deine Abgabe zugeordnet. Du kannst bei Deiner Nummer bleiben.
+
+</details>
+
+<details><summary><b>831004</b>: 12 von 12 richtig</summary>
+
+| Feld | Frage | Abgabe | Ergebnis |
+|---|---|---|---|
+| S04-1 | r in Deinem eigenen Seed-Datensatz (E&#95;mean × O&#95;mean, 2 Nach… | 0.24 | ✓ richtig |
+| S04-2 | Gepoolter Effekt (Fisher-z, Random Effects) | 0.32 | ✓ richtig |
+| S04-3 | 95 %-KI des gepoolten Effekts &#91;untere, obere&#93; | &#91;0.02, 0.61&#93; | ✓ richtig |
+| S04-4 | I² (in %) | 26.9 | ✓ richtig |
+| S04-5 | Modell A: R² | 0.13 | ✓ richtig |
+| S04-6 | Modell A: F | 3.80 | ✓ richtig |
+| S04-7 | Modell A: p | 0.006 | ✓ richtig |
+| S04-8 | Modell A: stärkster Prädiktor (Variable + β) | G 0.32 | ✓ richtig |
+| S04-9 | Modell A: größter VIF | 1.43 | ✓ richtig |
+| S04-10 | Modell B: R² | 0.02 | ✓ richtig |
+| S04-11 | Moderation: b der Interaktion E&#95;c &#42; G&#95;c | 0.01 | ✓ richtig |
+| S04-12 | Moderation: p der Interaktion | 0.871 | ✓ richtig |
+| S04-13 | Ein Satz: Warum findet Modell B (fast) nichts? | Es kann kein Zusammenhang zwischen Geschlecht, Alter und Bildungsgrad gefunden werden | liest Deine Lehrperson |
 
 </details>
 

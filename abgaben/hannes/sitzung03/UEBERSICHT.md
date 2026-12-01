@@ -1,6 +1,6 @@
 # Übersicht Gruppe hannes, Sitzung 03
 
-Prüfstand: Version 1 der Sollwerte. Abgaben: 17.
+Prüfstand: Version 1 der Sollwerte. Abgaben: 19.
 
 | Kennziffer | Richtig | Falsch | Fehlt | Nicht lesbar | Freitext | Eingang | Fassung | Konto | Hinweise |
 |---|---:|---:|---:|---:|---|---|---:|---|---|
@@ -13,12 +13,14 @@ Prüfstand: Version 1 der Sollwerte. Abgaben: 17.
 | 261831013 | 14 | 0 | 0 | 0 | 2/2 | 18.11.2026, 12:00 | 1 | MiriamLebert |   |
 | 261831018 | 13 | 1 | 0 | 0 | 2/2 | 25.11.2026, 09:37 (nach dem Sitzungstag) | 1 | Tommytrn02 |   |
 | 261831031 | 13 | 1 | 0 | 0 | 2/2 | 24.11.2026, 22:59 (nach dem Sitzungstag) | 2 | janinakilian |   |
+| 261831036 | 11 | 3 | 0 | 0 | 2/2 | 01.12.2026, 17:28 (nach dem Sitzungstag) | 1 | Lehrperson |   |
 | 261831037 | 12 | 0 | 0 | 2 | 2/2 | 25.11.2026, 09:19 (nach dem Sitzungstag) | 2 | lisasophierabe |   |
 | 261831038 | 14 | 0 | 0 | 0 | 2/2 | 25.11.2026, 10:47 (nach dem Sitzungstag) | 2 | b9fcy2z6m8-creator |   |
 | 31005 | 11 | 3 | 0 | 0 | 2/2 | 18.11.2026, 13:15 | 1 | claudiabirkle | über Konto zugeordnet zu 261831005 |
 | 31009 | 13 | 1 | 0 | 0 | 2/2 | 18.11.2026, 13:12 | 1 | mialudwig |   |
 | 31030 | 11 | 2 | 0 | 1 | 2/2 | 18.11.2026, 13:06 | 1 | Siahmardy |   |
 | 817 | 13 | 0 | 0 | 1 | 2/2 | 18.11.2026, 13:06 | 1 | svenjaschmidt1312 | über Konto zugeordnet zu 261831017 |
+| 831004 | 11 | 3 | 0 | 0 | 2/2 | 01.12.2026, 17:28 (nach dem Sitzungstag) | 1 | Lehrperson |   |
 | 831007 | 14 | 0 | 0 | 0 | 2/2 | 18.11.2026, 11:59 | 1 | chiaralorenzhmu07 |   |
 | 831015 | 14 | 0 | 0 | 0 | 2/2 | 18.11.2026, 12:04 | 1 | Mrmcmg | über Konto zugeordnet zu 31015 |
 
@@ -37,31 +39,33 @@ Prüfstand: Version 1 der Sollwerte. Abgaben: 17.
 | 261831013 | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | T | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | T |
 | 261831018 | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | T | ✓ | ✓ | ✓ | ✓ | ✓ | ✗ | T |
 | 261831031 | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | T | ✓ | ✓ | ✓ | ✓ | ✓ | ✗ | T |
+| 261831036 | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | T | ✗ | ✗ | ✓ | ✓ | ✓ | ✗ | T |
 | 261831037 | ✓ | ✓ | ✓ | ? | ? | ✓ | ✓ | ✓ | T | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | T |
 | 261831038 | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | T | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | T |
 | 31005 | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✗ | T | ✓ | ✓ | ✓ | ✓ | ✗ | ✗ | T |
 | 31009 | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✗ | T | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | T |
 | 31030 | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | T | ✗ | ✗ | ✓ | ✓ | ✓ | ? | T |
 | 817 | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | T | ✓ | ✓ | ✓ | ✓ | ✓ | ? | T |
+| 831004 | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | T | ✗ | ✗ | ✓ | ✓ | ✓ | ✗ | T |
 | 831007 | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | T | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | T |
 | 831015 | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | T | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | T |
 
 | Feld | Frage | Treffer |
 |---|---|---|
-| S03-1 | Anzahl gültiger Werte (Valid) von E&#95;mean | 15 von 17 |
-| S03-2 | Mittelwert N&#95;mean | 15 von 17 |
-| S03-3 | SD N&#95;mean | 16 von 17 |
-| S03-4 | Skala mit dem höchsten Cronbach's α (Skala + α) | 14 von 17 |
-| S03-5 | Skala mit dem niedrigsten Cronbach's α (Skala + α) | 13 von 17 |
-| S03-6 | H1: Pearson r (V&#95;mean × N&#95;mean) | 15 von 17 |
-| S03-7 | H1: p-Wert | 15 von 17 |
-| S03-8 | Wie viele der Hypothesen H1–H4 sind signifikant (p &lt; .05, zweiseitig … | 12 von 17 |
-| S03-10 | t1: t | 14 von 17 |
-| S03-11 | t1: Cohen's d | 15 von 17 |
-| S03-12 | t2 (Welch-Zeile): t | 15 von 17 |
-| S03-13 | t2 (Welch-Zeile): p | 15 von 17 |
-| S03-14 | t2: Cohen's d | 14 von 17 |
-| S03-15 | t3 (Welch-Zeile): p | 8 von 17 |
+| S03-1 | Anzahl gültiger Werte (Valid) von E&#95;mean | 17 von 19 |
+| S03-2 | Mittelwert N&#95;mean | 17 von 19 |
+| S03-3 | SD N&#95;mean | 18 von 19 |
+| S03-4 | Skala mit dem höchsten Cronbach's α (Skala + α) | 16 von 19 |
+| S03-5 | Skala mit dem niedrigsten Cronbach's α (Skala + α) | 15 von 19 |
+| S03-6 | H1: Pearson r (V&#95;mean × N&#95;mean) | 17 von 19 |
+| S03-7 | H1: p-Wert | 17 von 19 |
+| S03-8 | Wie viele der Hypothesen H1–H4 sind signifikant (p &lt; .05, zweiseitig … | 14 von 19 |
+| S03-10 | t1: t | 14 von 19 |
+| S03-11 | t1: Cohen's d | 15 von 19 |
+| S03-12 | t2 (Welch-Zeile): t | 17 von 19 |
+| S03-13 | t2 (Welch-Zeile): p | 17 von 19 |
+| S03-14 | t2: Cohen's d | 16 von 19 |
+| S03-15 | t3 (Welch-Zeile): p | 8 von 19 |
 
 ## Details je Kennziffer
 
@@ -278,6 +282,29 @@ Abgegebene Werte je Feld, so wie sie verstanden wurden. Ein Klick klappt die Zei
 
 </details>
 
+<details><summary><b>261831036</b>: 11 von 14 richtig</summary>
+
+| Feld | Frage | Abgabe | Ergebnis |
+|---|---|---|---|
+| S03-1 | Anzahl gültiger Werte (Valid) von E&#95;mean | 117 | ✓ richtig |
+| S03-2 | Mittelwert N&#95;mean | 3.08 | ✓ richtig |
+| S03-3 | SD N&#95;mean | 0.89 | ✓ richtig |
+| S03-4 | Skala mit dem höchsten Cronbach's α (Skala + α) | E 0.74 | ✓ richtig |
+| S03-5 | Skala mit dem niedrigsten Cronbach's α (Skala + α) | N 0.59 | ✓ richtig |
+| S03-6 | H1: Pearson r (V&#95;mean × N&#95;mean) | 0.07 | ✓ richtig |
+| S03-7 | H1: p-Wert | 0.443 | ✓ richtig |
+| S03-8 | Wie viele der Hypothesen H1–H4 sind signifikant (p &lt; .05, z… | 1 | ✓ richtig |
+| S03-9 | Eine alternative Erklärung (Drittvariable) für eine der Kor… | Selbstbewusstsein -&gt; mehr Offenheit und Extraversion | liest Deine Lehrperson |
+| S03-10 | t1: t | 1.00 | ✗ falsch |
+| S03-11 | t1: Cohen's d | 0.10 | ✗ falsch |
+| S03-12 | t2 (Welch-Zeile): t | 0.96 | ✓ richtig |
+| S03-13 | t2 (Welch-Zeile): p | 0.342 | ✓ richtig |
+| S03-14 | t2: Cohen's d | 0.19 | ✓ richtig |
+| S03-15 | t3 (Welch-Zeile): p | 0.051 | ✗ falsch |
+| S03-16 | Ein Satz: Welche Schlussfolgerung ziehst Du aus t2, und wel… | Geschlecht 1 zeigen höhere Werte auf dem Faktor Verträglichkeit. Es zeigt sich keine Signifikanz, was auf einen ungenügend großen Unterschied schließen lässt. | liest Deine Lehrperson |
+
+</details>
+
 <details><summary><b>261831037</b>: 12 von 14 richtig</summary>
 
 | Feld | Frage | Abgabe | Ergebnis |
@@ -417,6 +444,29 @@ Abgegebene Werte je Feld, so wie sie verstanden wurden. Ein Klick klappt die Zei
 | S03-16 | Ein Satz: Welche Schlussfolgerung ziehst Du aus t2, und wel… | Frauen zeigen höhere Werte auf dem Faktor Verträglichkeit. Es zeigt sich jedoch keine Signifikanz, was auf einen nicht ausreichend großen Unterschied hindeutet. | liest Deine Lehrperson |
 
 - Die Kennziffer im Dateinamen steht nicht im Stand Deiner Gruppe. Über Dein GitHub-Konto gehört zu Dir die Kennziffer 261831017, darüber wurde Deine Abgabe zugeordnet. Du kannst bei Deiner Nummer bleiben.
+
+</details>
+
+<details><summary><b>831004</b>: 11 von 14 richtig</summary>
+
+| Feld | Frage | Abgabe | Ergebnis |
+|---|---|---|---|
+| S03-1 | Anzahl gültiger Werte (Valid) von E&#95;mean | 117 | ✓ richtig |
+| S03-2 | Mittelwert N&#95;mean | 3.08 | ✓ richtig |
+| S03-3 | SD N&#95;mean | 0.89 | ✓ richtig |
+| S03-4 | Skala mit dem höchsten Cronbach's α (Skala + α) | E 0.74 | ✓ richtig |
+| S03-5 | Skala mit dem niedrigsten Cronbach's α (Skala + α) | N 0.59 | ✓ richtig |
+| S03-6 | H1: Pearson r (V&#95;mean × N&#95;mean) | 0.07 | ✓ richtig |
+| S03-7 | H1: p-Wert | 0.443 | ✓ richtig |
+| S03-8 | Wie viele der Hypothesen H1–H4 sind signifikant (p &lt; .05, z… | 1 | ✓ richtig |
+| S03-9 | Eine alternative Erklärung (Drittvariable) für eine der Kor… | Selbstbewusstsein führt zu mehr Offenheit und Extraversion | liest Deine Lehrperson |
+| S03-10 | t1: t | 1.00 | ✗ falsch |
+| S03-11 | t1: Cohen's d | 0.10 | ✗ falsch |
+| S03-12 | t2 (Welch-Zeile): t | 0.96 | ✓ richtig |
+| S03-13 | t2 (Welch-Zeile): p | 0.342 | ✓ richtig |
+| S03-14 | t2: Cohen's d | 0.19 | ✓ richtig |
+| S03-15 | t3 (Welch-Zeile): p | 0.051 | ✗ falsch |
+| S03-16 | Ein Satz: Welche Schlussfolgerung ziehst Du aus t2, und wel… | Frauen zeigen höhere Werte auf dem Faktor Verträglichkeit. Es zeigt sich allerdings keine Signifikanz, was auf einen nicht ausreichend großen Unterschied hindeutet. | liest Deine Lehrperson |
 
 </details>
 
