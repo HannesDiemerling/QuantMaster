@@ -1,0 +1,9 @@
+S06-1 CFA: χ²: 264,076
+S06-2 CFA: df: 179
+S06-3 CFA: CFI: 0,843
+S06-4 CFA: RMSEA: 0,06293
+S06-5 Mediation: indirekter Effekt (3 Nachkommastellen): 0,034
+S06-6 Mediation: 95 %-Bootstrap-KI [untere, obere]: -0,01305, 0,09890
+S06-7 Mediation: Enthält das 95 %-KI die 0? (ja/nein): ja
+S06-8 Mediation: direkter Effekt c' (3 Nachkommastellen): 0,365
+S06-9 Ein Satz: Was hat der Bootstrap hier gemacht? Der Bootstrap hat 5.000 neue Stichproben mit Zurücklegen gezogen und für jede den indirekten Effekt neu berechnet, um dessen Verteilung und 95-%-Konfidenzintervall zu bestimmen.
