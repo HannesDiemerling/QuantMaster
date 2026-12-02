@@ -1,6 +1,6 @@
 # Übersicht Gruppe hannes, Sitzung 06
 
-Prüfstand: Version 1 der Sollwerte. Abgaben: 7.
+Prüfstand: Version 1 der Sollwerte. Abgaben: 8.
 
 | Kennziffer | Richtig | Falsch | Fehlt | Nicht lesbar | Freitext | Eingang | Fassung | Konto | Hinweise |
 |---|---:|---:|---:|---:|---|---|---:|---|---|
@@ -8,6 +8,7 @@ Prüfstand: Version 1 der Sollwerte. Abgaben: 7.
 | 310 | 8 | 0 | 0 | 0 | 1/1 | 02.12.2026, 12:04 | 1 | Siahmardy | über Konto zugeordnet zu 31030 |
 | 31005 | 8 | 0 | 0 | 0 | 1/1 | 02.12.2026, 12:00 | 1 | claudiabirkle | über Konto zugeordnet zu 261831005 |
 | 31009 | 7 | 1 | 0 | 0 | 1/1 | 02.12.2026, 11:58 | 1 | mialudwig |   |
+| 31014 | 8 | 0 | 0 | 0 | 1/1 | 02.12.2026, 13:37 | 1 | la03-m | über Konto zugeordnet zu 261831014 |
 | 817 | 8 | 0 | 0 | 0 | 1/1 | 02.12.2026, 12:15 | 1 | svenjaschmidt1312 | über Konto zugeordnet zu 261831017 |
 | 831007 | 7 | 0 | 0 | 1 | 1/1 | 02.12.2026, 11:51 | 1 | chiaralorenzhmu07 |   |
 | 831015 | 8 | 0 | 0 | 0 | 1/1 | 02.12.2026, 11:50 | 1 | Mrmcmg | über Konto zugeordnet zu 31015 |
@@ -22,20 +23,21 @@ Prüfstand: Version 1 der Sollwerte. Abgaben: 7.
 | 310 | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | T |
 | 31005 | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | T |
 | 31009 | ✗ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | T |
+| 31014 | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | T |
 | 817 | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | T |
 | 831007 | ✓ | ✓ | ✓ | ✓ | ✓ | ? | ✓ | ✓ | T |
 | 831015 | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | T |
 
 | Feld | Frage | Treffer |
 |---|---|---|
-| S06-1 | CFA: χ² | 6 von 7 |
-| S06-2 | CFA: df | 7 von 7 |
-| S06-3 | CFA: CFI | 7 von 7 |
-| S06-4 | CFA: RMSEA | 7 von 7 |
-| S06-5 | Mediation: indirekter Effekt (3 Nachkommastellen) | 7 von 7 |
-| S06-6 | Mediation: 95 %-Bootstrap-KI &#91;untere, obere&#93; | 6 von 7 |
-| S06-7 | Mediation: Enthält das 95 %-KI die 0? (ja/nein) | 7 von 7 |
-| S06-8 | Mediation: direkter Effekt c' (3 Nachkommastellen) | 7 von 7 |
+| S06-1 | CFA: χ² | 7 von 8 |
+| S06-2 | CFA: df | 8 von 8 |
+| S06-3 | CFA: CFI | 8 von 8 |
+| S06-4 | CFA: RMSEA | 8 von 8 |
+| S06-5 | Mediation: indirekter Effekt (3 Nachkommastellen) | 8 von 8 |
+| S06-6 | Mediation: 95 %-Bootstrap-KI &#91;untere, obere&#93; | 7 von 8 |
+| S06-7 | Mediation: Enthält das 95 %-KI die 0? (ja/nein) | 8 von 8 |
+| S06-8 | Mediation: direkter Effekt c' (3 Nachkommastellen) | 8 von 8 |
 
 ## Details je Kennziffer
 
@@ -106,6 +108,24 @@ Abgegebene Werte je Feld, so wie sie verstanden wurden. Ein Klick klappt die Zei
 | S06-7 | Mediation: Enthält das 95 %-KI die 0? (ja/nein) | ja | ✓ richtig |
 | S06-8 | Mediation: direkter Effekt c' (3 Nachkommastellen) | 0.365 | ✓ richtig |
 | S06-9 | Ein Satz: Was hat der Bootstrap hier gemacht? | Der Bootstrap zieht 5000 Mal aus dem Datensatz, um die empirische Verteilung indirekten Effekts zu schätzen | liest Deine Lehrperson |
+
+</details>
+
+<details><summary><b>31014</b>: 8 von 8 richtig</summary>
+
+| Feld | Frage | Abgabe | Ergebnis |
+|---|---|---|---|
+| S06-1 | CFA: χ² | 264.08 | ✓ richtig |
+| S06-2 | CFA: df | 179 | ✓ richtig |
+| S06-3 | CFA: CFI | 0.84 | ✓ richtig |
+| S06-4 | CFA: RMSEA | 0.06 | ✓ richtig |
+| S06-5 | Mediation: indirekter Effekt (3 Nachkommastellen) | 0.034 | ✓ richtig |
+| S06-6 | Mediation: 95 %-Bootstrap-KI &#91;untere, obere&#93; | &#91;-0.013, 0.098&#93; | ✓ richtig |
+| S06-7 | Mediation: Enthält das 95 %-KI die 0? (ja/nein) | ja | ✓ richtig |
+| S06-8 | Mediation: direkter Effekt c' (3 Nachkommastellen) | 0.365 | ✓ richtig |
+| S06-9 | Ein Satz: Was hat der Bootstrap hier gemacht? | generiert zufällige Stichproben, berechnet indirekten Effekt und schätzt Konfidenzintervall zur Signifikanzprüfung ohne Normalverteilungsannahme. | liest Deine Lehrperson |
+
+- Die Kennziffer im Dateinamen steht nicht im Stand Deiner Gruppe. Über Dein GitHub-Konto gehört zu Dir die Kennziffer 261831014, darüber wurde Deine Abgabe zugeordnet. Du kannst bei Deiner Nummer bleiben.
 
 </details>
 
