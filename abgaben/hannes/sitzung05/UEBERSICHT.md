@@ -1,10 +1,12 @@
 # Übersicht Gruppe hannes, Sitzung 05
 
-Prüfstand: Version 1 der Sollwerte. Abgaben: 4.
+Prüfstand: Version 1 der Sollwerte. Abgaben: 6.
 
 | Kennziffer | Richtig | Falsch | Fehlt | Nicht lesbar | Freitext | Eingang | Fassung | Konto | Hinweise |
 |---|---:|---:|---:|---:|---|---|---:|---|---|
 | 261831013 | 4 | 0 | 0 | 0 | 1/1 | 02.12.2026, 11:02 | 1 | MiriamLebert |   |
+| 31005 | 3 | 1 | 0 | 0 | 1/1 | 02.12.2026, 11:06 | 1 | claudiabirkle | über Konto zugeordnet zu 261831005 |
+| 31009 | 3 | 1 | 0 | 0 | 1/1 | 02.12.2026, 11:06 | 1 | mialudwig |   |
 | 31014 | 4 | 0 | 0 | 0 | 1/1 | 02.12.2026, 11:05 | 1 | la03-m | über Konto zugeordnet zu 261831014 |
 | 831007 | 4 | 0 | 0 | 0 | 1/1 | 02.12.2026, 11:05 | 1 | chiaralorenzhmu07 |   |
 | 831015 | 4 | 0 | 0 | 0 | 1/1 | 02.12.2026, 11:05 | 1 | Mrmcmg | über Konto zugeordnet zu 31015 |
@@ -16,16 +18,18 @@ Prüfstand: Version 1 der Sollwerte. Abgaben: 4.
 | Kennziffer | 1 | 2 | 3 | 4 | 5 | 6 |
 |---|:-:|:-:|:-:|:-:|:-:|:-:|
 | 261831013 | ✓ | ✓ | ✓ | ✓ | ~ | T |
+| 31005 | ✗ | ✓ | ✓ | ✓ | ~ | T |
+| 31009 | ✗ | ✓ | ✓ | ✓ | ~ | T |
 | 31014 | ✓ | ✓ | ✓ | ✓ | ~ | T |
 | 831007 | ✓ | ✓ | ✓ | ✓ | ~ | T |
 | 831015 | ✓ | ✓ | ✓ | ✓ | ~ | T |
 
 | Feld | Frage | Treffer |
 |---|---|---|
-| S05-1 | Mixed Model: fester Effekt E&#95;mean (3 Nachkommastellen) | 4 von 4 |
-| S05-2 | Mixed Model: Varianz quelle&#95;datensatz (3 Nachkommastellen) | 4 von 4 |
-| S05-3 | Mixed Model: ICC, selbst berechnet (3 Nachkommastellen) | 4 von 4 |
-| S05-4 | KMO (Overall MSA) | 4 von 4 |
+| S05-1 | Mixed Model: fester Effekt E&#95;mean (3 Nachkommastellen) | 4 von 6 |
+| S05-2 | Mixed Model: Varianz quelle&#95;datensatz (3 Nachkommastellen) | 6 von 6 |
+| S05-3 | Mixed Model: ICC, selbst berechnet (3 Nachkommastellen) | 6 von 6 |
+| S05-4 | KMO (Overall MSA) | 6 von 6 |
 
 ## Details je Kennziffer
 
@@ -36,6 +40,34 @@ Abgegebene Werte je Feld, so wie sie verstanden wurden. Ein Klick klappt die Zei
 | Feld | Frage | Abgabe | Ergebnis |
 |---|---|---|---|
 | S05-1 | Mixed Model: fester Effekt E&#95;mean (3 Nachkommastellen) | 0.219 | ✓ richtig |
+| S05-2 | Mixed Model: Varianz quelle&#95;datensatz (3 Nachkommastellen) | 0.003 | ✓ richtig |
+| S05-3 | Mixed Model: ICC, selbst berechnet (3 Nachkommastellen) | 0.003 | ✓ richtig |
+| S05-4 | KMO (Overall MSA) | 0.72 | ✓ richtig |
+| S05-5 | Anzahl Faktoren, die JASP vorschlägt | 3 | ~ plausibel |
+| S05-6 | Laden die vier E-Items gemeinsam auf einem Faktor? (ja/nein) | ja | liest Deine Lehrperson |
+
+</details>
+
+<details><summary><b>31005</b>: 3 von 4 richtig</summary>
+
+| Feld | Frage | Abgabe | Ergebnis |
+|---|---|---|---|
+| S05-1 | Mixed Model: fester Effekt E&#95;mean (3 Nachkommastellen) | 6.878 | ✗ falsch |
+| S05-2 | Mixed Model: Varianz quelle&#95;datensatz (3 Nachkommastellen) | 0.003 | ✓ richtig |
+| S05-3 | Mixed Model: ICC, selbst berechnet (3 Nachkommastellen) | 0.003 | ✓ richtig |
+| S05-4 | KMO (Overall MSA) | 0.72 | ✓ richtig |
+| S05-5 | Anzahl Faktoren, die JASP vorschlägt | 3 | ~ plausibel |
+| S05-6 | Laden die vier E-Items gemeinsam auf einem Faktor? (ja/nein) | Ja | liest Deine Lehrperson |
+
+- Die Kennziffer im Dateinamen steht nicht im Stand Deiner Gruppe. Über Dein GitHub-Konto gehört zu Dir die Kennziffer 261831005, darüber wurde Deine Abgabe zugeordnet. Du kannst bei Deiner Nummer bleiben.
+
+</details>
+
+<details><summary><b>31009</b>: 3 von 4 richtig</summary>
+
+| Feld | Frage | Abgabe | Ergebnis |
+|---|---|---|---|
+| S05-1 | Mixed Model: fester Effekt E&#95;mean (3 Nachkommastellen) | 6.878 | ✗ falsch |
 | S05-2 | Mixed Model: Varianz quelle&#95;datensatz (3 Nachkommastellen) | 0.003 | ✓ richtig |
 | S05-3 | Mixed Model: ICC, selbst berechnet (3 Nachkommastellen) | 0.003 | ✓ richtig |
 | S05-4 | KMO (Overall MSA) | 0.72 | ✓ richtig |
