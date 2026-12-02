@@ -1,0 +1,39 @@
+# Übersicht Gruppe hannes, Sitzung 05
+
+Prüfstand: Version 1 der Sollwerte. Abgaben: 1.
+
+| Kennziffer | Richtig | Falsch | Fehlt | Nicht lesbar | Freitext | Eingang | Fassung | Konto | Hinweise |
+|---|---:|---:|---:|---:|---|---|---:|---|---|
+| 261831013 | 4 | 0 | 0 | 0 | 1/1 | 02.12.2026, 11:02 | 1 | MiriamLebert |   |
+
+## Felder im Überblick
+
+✓ richtig, ✗ falsch, – fehlt, ? nicht lesbar, T Freitext, ~ Plausibilität, · ohne Sollwert. Felder mit weniger als 30 Prozent Treffern sind markiert, dort lohnt ein Blick auf die Sollwerte oder die Formel.
+
+| Kennziffer | 1 | 2 | 3 | 4 | 5 | 6 |
+|---|:-:|:-:|:-:|:-:|:-:|:-:|
+| 261831013 | ✓ | ✓ | ✓ | ✓ | ~ | T |
+
+| Feld | Frage | Treffer |
+|---|---|---|
+| S05-1 | Mixed Model: fester Effekt E&#95;mean (3 Nachkommastellen) | 1 von 1 |
+| S05-2 | Mixed Model: Varianz quelle&#95;datensatz (3 Nachkommastellen) | 1 von 1 |
+| S05-3 | Mixed Model: ICC, selbst berechnet (3 Nachkommastellen) | 1 von 1 |
+| S05-4 | KMO (Overall MSA) | 1 von 1 |
+
+## Details je Kennziffer
+
+Abgegebene Werte je Feld, so wie sie verstanden wurden. Ein Klick klappt die Zeile auf.
+
+<details><summary><b>261831013</b>: 4 von 4 richtig</summary>
+
+| Feld | Frage | Abgabe | Ergebnis |
+|---|---|---|---|
+| S05-1 | Mixed Model: fester Effekt E&#95;mean (3 Nachkommastellen) | 0.219 | ✓ richtig |
+| S05-2 | Mixed Model: Varianz quelle&#95;datensatz (3 Nachkommastellen) | 0.003 | ✓ richtig |
+| S05-3 | Mixed Model: ICC, selbst berechnet (3 Nachkommastellen) | 0.003 | ✓ richtig |
+| S05-4 | KMO (Overall MSA) | 0.72 | ✓ richtig |
+| S05-5 | Anzahl Faktoren, die JASP vorschlägt | 3 | ~ plausibel |
+| S05-6 | Laden die vier E-Items gemeinsam auf einem Faktor? (ja/nein) | ja | liest Deine Lehrperson |
+
+</details>
