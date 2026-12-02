@@ -1,0 +1,6 @@
+S05-1 Mixed Model: fester Effekt E_mean (3 Nachkommastellen): 0.219
+S05-2 Mixed Model: Varianz quelle_datensatz (3 Nachkommastellen): 0.003
+S05-3 Mixed Model: ICC, selbst berechnet (3 Nachkommastellen): 0.003
+S05-4 KMO (Overall MSA): 0.723
+S05-5 Anzahl Faktoren, die JASP vorschlägt:3 
+S05-6 Laden die vier E-Items gemeinsam auf einem Faktor? (ja/nein): ja
