@@ -1,0 +1,66 @@
+# Übersicht Gruppe hannes, Sitzung 06
+
+Prüfstand: Version 1 der Sollwerte. Abgaben: 2.
+
+| Kennziffer | Richtig | Falsch | Fehlt | Nicht lesbar | Freitext | Eingang | Fassung | Konto | Hinweise |
+|---|---:|---:|---:|---:|---|---|---:|---|---|
+| 261831013 | 8 | 0 | 0 | 0 | 1/1 | 02.12.2026, 11:50 | 1 | MiriamLebert |   |
+| 831015 | 8 | 0 | 0 | 0 | 1/1 | 02.12.2026, 11:50 | 1 | Mrmcmg | über Konto zugeordnet zu 31015 |
+
+## Felder im Überblick
+
+✓ richtig, ✗ falsch, – fehlt, ? nicht lesbar, T Freitext, ~ Plausibilität, · ohne Sollwert. Felder mit weniger als 30 Prozent Treffern sind markiert, dort lohnt ein Blick auf die Sollwerte oder die Formel.
+
+| Kennziffer | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 |
+|---|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
+| 261831013 | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | T |
+| 831015 | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | T |
+
+| Feld | Frage | Treffer |
+|---|---|---|
+| S06-1 | CFA: χ² | 2 von 2 |
+| S06-2 | CFA: df | 2 von 2 |
+| S06-3 | CFA: CFI | 2 von 2 |
+| S06-4 | CFA: RMSEA | 2 von 2 |
+| S06-5 | Mediation: indirekter Effekt (3 Nachkommastellen) | 2 von 2 |
+| S06-6 | Mediation: 95 %-Bootstrap-KI &#91;untere, obere&#93; | 2 von 2 |
+| S06-7 | Mediation: Enthält das 95 %-KI die 0? (ja/nein) | 2 von 2 |
+| S06-8 | Mediation: direkter Effekt c' (3 Nachkommastellen) | 2 von 2 |
+
+## Details je Kennziffer
+
+Abgegebene Werte je Feld, so wie sie verstanden wurden. Ein Klick klappt die Zeile auf.
+
+<details><summary><b>261831013</b>: 8 von 8 richtig</summary>
+
+| Feld | Frage | Abgabe | Ergebnis |
+|---|---|---|---|
+| S06-1 | CFA: χ² | 264.08 | ✓ richtig |
+| S06-2 | CFA: df | 179 | ✓ richtig |
+| S06-3 | CFA: CFI | 0.84 | ✓ richtig |
+| S06-4 | CFA: RMSEA | 0.06 | ✓ richtig |
+| S06-5 | Mediation: indirekter Effekt (3 Nachkommastellen) | 0.034 | ✓ richtig |
+| S06-6 | Mediation: 95 %-Bootstrap-KI &#91;untere, obere&#93; | &#91;-0.016, 0.098&#93; | ✓ richtig |
+| S06-7 | Mediation: Enthält das 95 %-KI die 0? (ja/nein) | ja | ✓ richtig |
+| S06-8 | Mediation: direkter Effekt c' (3 Nachkommastellen) | 0.365 | ✓ richtig |
+| S06-9 | Ein Satz: Was hat der Bootstrap hier gemacht? | Der Bootstrap hat 5 000-mal mit Zurücklegen neue Stichproben aus den Daten gezogen, darin jedes Mal das Mediationsmodell neu geschätzt. | liest Deine Lehrperson |
+
+</details>
+
+<details><summary><b>831015</b>: 8 von 8 richtig</summary>
+
+| Feld | Frage | Abgabe | Ergebnis |
+|---|---|---|---|
+| S06-1 | CFA: χ² | 264.08 | ✓ richtig |
+| S06-2 | CFA: df | 179 | ✓ richtig |
+| S06-3 | CFA: CFI | 0.84 | ✓ richtig |
+| S06-4 | CFA: RMSEA | 0.06 | ✓ richtig |
+| S06-5 | Mediation: indirekter Effekt (3 Nachkommastellen) | 0.034 | ✓ richtig |
+| S06-6 | Mediation: 95 %-Bootstrap-KI &#91;untere, obere&#93; | &#91;-0.014, 0.099&#93; | ✓ richtig |
+| S06-7 | Mediation: Enthält das 95 %-KI die 0? (ja/nein) | ja | ✓ richtig |
+| S06-8 | Mediation: direkter Effekt c' (3 Nachkommastellen) | 0.365 | ✓ richtig |
+| S06-9 | Ein Satz: Was hat der Bootstrap hier gemacht? | Der Bootstrap hat 5000 zufällige stichproben aus dem Datensatz gezogen um mehr sicherheit bei der schätzung der Konfidenzintervalle des indirekten Effekts zu erlangen. | liest Deine Lehrperson |
+
+- Die Kennziffer im Dateinamen steht nicht im Stand Deiner Gruppe. Über Dein GitHub-Konto gehört zu Dir die Kennziffer 31015, darüber wurde Deine Abgabe zugeordnet. Du kannst bei Deiner Nummer bleiben.
+
+</details>
