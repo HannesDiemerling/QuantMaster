@@ -1,0 +1,10 @@
+S07-1 BFI-Item mit den meisten fehlenden Werten (Item + Anzahl): BFI17 mit 2
+S07-2 Stichprobe in 2–3 Sätzen: Wer ist drin, welche (mind. zwei) Bias-Typen sind relevant? Es liegt vorwiegend ein Selection Bias an mehreren Stellen vor. Psychologiestudierende sind vorwiegend weiblich, jung & hoch gebildet, was sich in der Stichprobe wiederspiegelt, da primär weibliche Personen, Personen mit Bachelorabschluss und junge Personen teilgenommen haben. Außerdem liegt ein Self-Selection Bias vor, da Proband:innen freiwillig aufgrund von Lerninteresse das Seminar durchführen & den Fragebogen ausgefüllt haben.
+S07-3 Nötiges N pro Gruppe: d = 0.5, Power .80, α = .05, zweiseitig: 64
+S07-4 Nötiges N pro Gruppe: d = 0.3, sonst gleich: 176
+S07-5 Power bei n = 30 pro Gruppe und d = 0.5 (als Anteil zwischen 0 und 1): 0,4779
+S07-6 A1: F(df1, df2): F(5, 111) = 0.76
+S07-7 A1: p: .579
+S07-8 A1: η²: 0.033
+S07-9 A1: p des Levene-Tests: .290
+S07-10 A3: p: .089
