@@ -1,0 +1,13 @@
+S04-1 r in Deinem eigenen Seed-Datensatz (E_mean × O_mean, 2 Nachkommastellen): 0,2373
+S04-2 Gepoolter Effekt (Fisher-z, Random Effects): 0,3208
+S04-3 95 %-KI des gepoolten Effekts [untere, obere]:  0,02460; 0,6169
+S04-4 I² (in %): 27,3%
+S04-5 Modell A: R²: 0,130
+S04-6 Modell A: F: 3.980
+S04-7 Modell A: p: 0,005
+S04-8 Modell A: stärkster Prädiktor (Variable + β): p<.002
+S04-9 Modell A: größter VIF: O_mean 
+S04-10 Modell B: R²: 0,022
+S04-11 Moderation: b der Interaktion E_c * G_c: 0,01088
+S04-12 Moderation: p der Interaktion: .889
+S04-13 Ein Satz: Warum findet Modell B (fast) nichts? weil es nicht statistisch siginifikant ist 
