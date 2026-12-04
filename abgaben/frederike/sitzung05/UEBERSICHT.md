@@ -1,6 +1,6 @@
 # Übersicht Gruppe frederike, Sitzung 05
 
-Prüfstand: Version 1 der Sollwerte. Abgaben: 6.
+Prüfstand: Version 1 der Sollwerte. Abgaben: 7.
 
 | Kennziffer | Richtig | Falsch | Fehlt | Nicht lesbar | Freitext | Eingang | Fassung | Konto | Hinweise |
 |---|---:|---:|---:|---:|---|---|---:|---|---|
@@ -8,6 +8,7 @@ Prüfstand: Version 1 der Sollwerte. Abgaben: 6.
 | 831024 | 4 | 0 | 0 | 0 | 1/1 | 04.12.2026, 11:36 | 1 | larapff |   |
 | 831025 | 2 | 2 | 0 | 0 | 1/1 | 04.12.2026, 11:31 | 1 | luise2205 |   |
 | 831027 | 2 | 2 | 0 | 0 | 1/1 | 04.12.2026, 11:31 | 1 | annarcw |   |
+| 831028 | 2 | 2 | 0 | 0 | 1/1 | 04.12.2026, 11:39 | 1 | PaulinaSchaubert | über Konto zugeordnet zu 10 |
 | 831029 | 2 | 2 | 0 | 0 | 1/1 | 04.12.2026, 11:31 | 1 | melinaahke |   |
 | 831033 | 2 | 2 | 0 | 0 | 1/1 | 04.12.2026, 11:30 | 1 | ampfeil |   |
 
@@ -21,15 +22,16 @@ Prüfstand: Version 1 der Sollwerte. Abgaben: 6.
 | 831024 | ✓ | ✓ | ✓ | ✓ | ~ | T |
 | 831025 | ✓ | ✗ | ✗ | ✓ | ~ | T |
 | 831027 | ✓ | ✗ | ✗ | ✓ | ~ | T |
+| 831028 | ✓ | ✗ | ✗ | ✓ | ~ | T |
 | 831029 | ✓ | ✗ | ✗ | ✓ | ~ | T |
 | 831033 | ✓ | ✗ | ✗ | ✓ | ~ | T |
 
 | Feld | Frage | Treffer |
 |---|---|---|
-| S05-1 | Mixed Model: fester Effekt E&#95;mean (3 Nachkommastellen) | 6 von 6 |
-| S05-2 | Mixed Model: Varianz quelle&#95;datensatz (3 Nachkommastellen) | 2 von 6 |
-| S05-3 | Mixed Model: ICC, selbst berechnet (3 Nachkommastellen) | 2 von 6 |
-| S05-4 | KMO (Overall MSA) | 6 von 6 |
+| S05-1 | Mixed Model: fester Effekt E&#95;mean (3 Nachkommastellen) | 7 von 7 |
+| S05-2 | Mixed Model: Varianz quelle&#95;datensatz (3 Nachkommastellen) | 2 von 7 ⚠ |
+| S05-3 | Mixed Model: ICC, selbst berechnet (3 Nachkommastellen) | 2 von 7 ⚠ |
+| S05-4 | KMO (Overall MSA) | 7 von 7 |
 
 ## Details je Kennziffer
 
@@ -84,6 +86,21 @@ Abgegebene Werte je Feld, so wie sie verstanden wurden. Ein Klick klappt die Zei
 | S05-4 | KMO (Overall MSA) | 0.72 | ✓ richtig |
 | S05-5 | Anzahl Faktoren, die JASP vorschlägt | 3 | ~ plausibel |
 | S05-6 | Laden die vier E-Items gemeinsam auf einem Faktor? (ja/nein) | ja | liest Deine Lehrperson |
+
+</details>
+
+<details><summary><b>831028</b>: 2 von 4 richtig</summary>
+
+| Feld | Frage | Abgabe | Ergebnis |
+|---|---|---|---|
+| S05-1 | Mixed Model: fester Effekt E&#95;mean (3 Nachkommastellen) | 0.218 | ✓ richtig |
+| S05-2 | Mixed Model: Varianz quelle&#95;datensatz (3 Nachkommastellen) | 0.617 | ✗ falsch |
+| S05-3 | Mixed Model: ICC, selbst berechnet (3 Nachkommastellen) | 0.431 | ✗ falsch |
+| S05-4 | KMO (Overall MSA) | 0.72 | ✓ richtig |
+| S05-5 | Anzahl Faktoren, die JASP vorschlägt | 4 | ~ plausibel |
+| S05-6 | Laden die vier E-Items gemeinsam auf einem Faktor? (ja/nein) | Ja, auf Faktor 3. | liest Deine Lehrperson |
+
+- Die Kennziffer im Dateinamen steht nicht im Stand Deiner Gruppe. Über Dein GitHub-Konto gehört zu Dir die Kennziffer 10, darüber wurde Deine Abgabe zugeordnet. Du kannst bei Deiner Nummer bleiben.
 
 </details>
 
