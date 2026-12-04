@@ -1,0 +1,13 @@
+S04-1 r in Deinem eigenen Seed-Datensatz (E_mean × O_mean, 2 Nachkommastellen): 0.535
+S04-2 Gepoolter Effekt (Fisher-z, Random Effects): z=.597, se= ?
+S04-3 95 %-KI des gepoolten Effekts [untere, obere]: ?
+S04-4 I² (in %): ?
+S04-5 Modell A: R²: 0.360
+S04-6 Modell A: F: 3.980
+S04-7 Modell A: p: 0.005
+S04-8 Modell A: stärkster Prädiktor (Variable + β): G_mean + β = 0.3261
+S04-9 Modell A: größter VIF: O_mean = 1.428
+S04-10 Modell B: R²: R²= 0.021
+S04-11 Moderation: b der Interaktion E_c * G_c: b = 0.01088
+S04-12 Moderation: p der Interaktion: p=.889
+S04-13 Ein Satz: Warum findet Modell B (fast) nichts? soziodemografische Daten sagen können keine Persönlichkeitsmerkmale voraussagen
