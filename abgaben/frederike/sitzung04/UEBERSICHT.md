@@ -1,6 +1,6 @@
 # Übersicht Gruppe frederike, Sitzung 04
 
-Prüfstand: Version 1 der Sollwerte. Abgaben: 13.
+Prüfstand: Version 1 der Sollwerte. Abgaben: 14.
 
 | Kennziffer | Richtig | Falsch | Fehlt | Nicht lesbar | Freitext | Eingang | Fassung | Konto | Hinweise |
 |---|---:|---:|---:|---:|---|---|---:|---|---|
@@ -8,6 +8,7 @@ Prüfstand: Version 1 der Sollwerte. Abgaben: 13.
 | 261831021 | 10 | 0 | 0 | 2 | 1/1 | 04.12.2026, 10:47 | 1 | VL-xyz | Kennziffer nicht im Stand |
 | 831008 | 12 | 0 | 0 | 0 | 0/1 | 04.12.2026, 10:35 | 1 | HB0412 |   |
 | 831011 | 11 | 0 | 0 | 1 | 1/1 | 04.12.2026, 10:48 | 1 | amelieawhmu |   |
+| 831016 | 11 | 0 | 0 | 1 | 1/1 | 04.12.2026, 11:30 | 1 | nigrin170 |   |
 | 831019 | 11 | 1 | 0 | 0 | 1/1 | 04.12.2026, 10:43 | 1 | Lehrperson | Kennziffer nicht im Stand |
 | 831020 | 10 | 2 | 0 | 0 | 1/1 | 04.12.2026, 10:47 | 1 | michellekhl |   |
 | 831023 | 8 | 4 | 0 | 0 | 1/1 | 04.12.2026, 11:08 | 1 | Lene26 |   |
@@ -28,6 +29,7 @@ Prüfstand: Version 1 der Sollwerte. Abgaben: 13.
 | 261831021 | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ? | ? | ✓ | ✓ | ✓ | T |
 | 831008 | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | – |
 | 831011 | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ? | ✓ | ✓ | ✓ | ✓ | T |
+| 831016 | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ? | ✓ | ✓ | ✓ | ✓ | T |
 | 831019 | ✗ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | T |
 | 831020 | ✗ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✗ | ✓ | ✓ | ✓ | ✓ | T |
 | 831023 | ✓ | ✗ | ✓ | ✓ | ✓ | ✗ | ✗ | ✓ | ✗ | ✓ | ✓ | ✓ | T |
@@ -40,18 +42,18 @@ Prüfstand: Version 1 der Sollwerte. Abgaben: 13.
 
 | Feld | Frage | Treffer |
 |---|---|---|
-| S04-1 | r in Deinem eigenen Seed-Datensatz (E&#95;mean × O&#95;mean, 2 Nachkommastell… | 7 von 13 |
-| S04-2 | Gepoolter Effekt (Fisher-z, Random Effects) | 8 von 13 |
-| S04-3 | 95 %-KI des gepoolten Effekts &#91;untere, obere&#93; | 13 von 13 |
-| S04-4 | I² (in %) | 13 von 13 |
-| S04-5 | Modell A: R² | 13 von 13 |
-| S04-6 | Modell A: F | 11 von 13 |
-| S04-7 | Modell A: p | 11 von 13 |
-| S04-8 | Modell A: stärkster Prädiktor (Variable + β) | 5 von 13 |
-| S04-9 | Modell A: größter VIF | 6 von 13 |
-| S04-10 | Modell B: R² | 12 von 13 |
-| S04-11 | Moderation: b der Interaktion E&#95;c &#42; G&#95;c | 12 von 13 |
-| S04-12 | Moderation: p der Interaktion | 12 von 13 |
+| S04-1 | r in Deinem eigenen Seed-Datensatz (E&#95;mean × O&#95;mean, 2 Nachkommastell… | 8 von 14 |
+| S04-2 | Gepoolter Effekt (Fisher-z, Random Effects) | 9 von 14 |
+| S04-3 | 95 %-KI des gepoolten Effekts &#91;untere, obere&#93; | 14 von 14 |
+| S04-4 | I² (in %) | 14 von 14 |
+| S04-5 | Modell A: R² | 14 von 14 |
+| S04-6 | Modell A: F | 12 von 14 |
+| S04-7 | Modell A: p | 12 von 14 |
+| S04-8 | Modell A: stärkster Prädiktor (Variable + β) | 5 von 14 |
+| S04-9 | Modell A: größter VIF | 7 von 14 |
+| S04-10 | Modell B: R² | 13 von 14 |
+| S04-11 | Moderation: b der Interaktion E&#95;c &#42; G&#95;c | 13 von 14 |
+| S04-12 | Moderation: p der Interaktion | 13 von 14 |
 
 ## Details je Kennziffer
 
@@ -139,6 +141,26 @@ Abgegebene Werte je Feld, so wie sie verstanden wurden. Ein Klick klappt die Zei
 | S04-11 | Moderation: b der Interaktion E&#95;c &#42; G&#95;c | 0.01 | ✓ richtig |
 | S04-12 | Moderation: p der Interaktion | 0.889 | ✓ richtig |
 | S04-13 | Ein Satz: Warum findet Modell B (fast) nichts? | Weil weder das Geamtmodell noch die Interaktion statistisch signifikant sind. | liest Deine Lehrperson |
+
+</details>
+
+<details><summary><b>831016</b>: 11 von 12 richtig</summary>
+
+| Feld | Frage | Abgabe | Ergebnis |
+|---|---|---|---|
+| S04-1 | r in Deinem eigenen Seed-Datensatz (E&#95;mean × O&#95;mean, 2 Nach… | 0.54 | ✓ richtig |
+| S04-2 | Gepoolter Effekt (Fisher-z, Random Effects) | 0.32 | ✓ richtig |
+| S04-3 | 95 %-KI des gepoolten Effekts &#91;untere, obere&#93; | &#91;0.03, 0.62&#93; | ✓ richtig |
+| S04-4 | I² (in %) | 27.3 | ✓ richtig |
+| S04-5 | Modell A: R² | 0.13 | ✓ richtig |
+| S04-6 | Modell A: F | 3.98 | ✓ richtig |
+| S04-7 | Modell A: p | 0.005 | ✓ richtig |
+| S04-8 | Modell A: stärkster Prädiktor (Variable + β) | ß=0.33, p=.002 | ? nicht lesbar |
+| S04-9 | Modell A: größter VIF | 1.43 | ✓ richtig |
+| S04-10 | Modell B: R² | 0.02 | ✓ richtig |
+| S04-11 | Moderation: b der Interaktion E&#95;c &#42; G&#95;c | 0.01 | ✓ richtig |
+| S04-12 | Moderation: p der Interaktion | 0.889 | ✓ richtig |
+| S04-13 | Ein Satz: Warum findet Modell B (fast) nichts? | R erklärt nur .022 der Varianz (2,2%)-&gt; Alter und Bildung hat mit N nichts zu tun | liest Deine Lehrperson |
 
 </details>
 
