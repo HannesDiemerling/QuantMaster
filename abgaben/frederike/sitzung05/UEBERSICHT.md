@@ -1,11 +1,12 @@
 # Übersicht Gruppe frederike, Sitzung 05
 
-Prüfstand: Version 1 der Sollwerte. Abgaben: 10.
+Prüfstand: Version 1 der Sollwerte. Abgaben: 11.
 
 | Kennziffer | Richtig | Falsch | Fehlt | Nicht lesbar | Freitext | Eingang | Fassung | Konto | Hinweise |
 |---|---:|---:|---:|---:|---|---|---:|---|---|
 | 261831021 | 4 | 0 | 0 | 0 | 1/1 | 04.12.2026, 11:32 | 1 | VL-xyz | Kennziffer nicht im Stand |
 | 831008 | 4 | 0 | 0 | 0 | 1/1 | 04.12.2026, 11:44 | 1 | HB0412 |   |
+| 831011 | 4 | 0 | 0 | 0 | 1/1 | 04.12.2026, 11:55 | 1 | amelieawhmu |   |
 | 831020 | 4 | 0 | 0 | 0 | 1/1 | 04.12.2026, 11:53 | 1 | michellekhl |   |
 | 831022 | 2 | 2 | 0 | 0 | 1/1 | 04.12.2026, 11:39 | 1 | jakobschmidt7 | Kennziffer nicht im Stand |
 | 831024 | 4 | 0 | 0 | 0 | 1/1 | 04.12.2026, 11:36 | 1 | larapff |   |
@@ -23,6 +24,7 @@ Prüfstand: Version 1 der Sollwerte. Abgaben: 10.
 |---|:-:|:-:|:-:|:-:|:-:|:-:|
 | 261831021 | ✓ | ✓ | ✓ | ✓ | ~ | T |
 | 831008 | ✓ | ✓ | ✓ | ✓ | ~ | T |
+| 831011 | ✓ | ✓ | ✓ | ✓ | ~ | T |
 | 831020 | ✓ | ✓ | ✓ | ✓ | ~ | T |
 | 831022 | ✓ | ✗ | ✗ | ✓ | ~ | T |
 | 831024 | ✓ | ✓ | ✓ | ✓ | ~ | T |
@@ -34,10 +36,10 @@ Prüfstand: Version 1 der Sollwerte. Abgaben: 10.
 
 | Feld | Frage | Treffer |
 |---|---|---|
-| S05-1 | Mixed Model: fester Effekt E&#95;mean (3 Nachkommastellen) | 10 von 10 |
-| S05-2 | Mixed Model: Varianz quelle&#95;datensatz (3 Nachkommastellen) | 4 von 10 |
-| S05-3 | Mixed Model: ICC, selbst berechnet (3 Nachkommastellen) | 4 von 10 |
-| S05-4 | KMO (Overall MSA) | 10 von 10 |
+| S05-1 | Mixed Model: fester Effekt E&#95;mean (3 Nachkommastellen) | 11 von 11 |
+| S05-2 | Mixed Model: Varianz quelle&#95;datensatz (3 Nachkommastellen) | 5 von 11 |
+| S05-3 | Mixed Model: ICC, selbst berechnet (3 Nachkommastellen) | 5 von 11 |
+| S05-4 | KMO (Overall MSA) | 11 von 11 |
 
 ## Details je Kennziffer
 
@@ -65,6 +67,19 @@ Abgegebene Werte je Feld, so wie sie verstanden wurden. Ein Klick klappt die Zei
 | S05-3 | Mixed Model: ICC, selbst berechnet (3 Nachkommastellen) | 0.003 | ✓ richtig |
 | S05-4 | KMO (Overall MSA) | 0.72 | ✓ richtig |
 | S05-5 | Anzahl Faktoren, die JASP vorschlägt | 3 | ~ plausibel |
+| S05-6 | Laden die vier E-Items gemeinsam auf einem Faktor? (ja/nein) | ja | liest Deine Lehrperson |
+
+</details>
+
+<details><summary><b>831011</b>: 4 von 4 richtig</summary>
+
+| Feld | Frage | Abgabe | Ergebnis |
+|---|---|---|---|
+| S05-1 | Mixed Model: fester Effekt E&#95;mean (3 Nachkommastellen) | 0.219 | ✓ richtig |
+| S05-2 | Mixed Model: Varianz quelle&#95;datensatz (3 Nachkommastellen) | 0.000 | ✓ richtig |
+| S05-3 | Mixed Model: ICC, selbst berechnet (3 Nachkommastellen) | 0.005 | ✓ richtig |
+| S05-4 | KMO (Overall MSA) | 0.72 | ✓ richtig |
+| S05-5 | Anzahl Faktoren, die JASP vorschlägt | 1 | ~ plausibel |
 | S05-6 | Laden die vier E-Items gemeinsam auf einem Faktor? (ja/nein) | ja | liest Deine Lehrperson |
 
 </details>
