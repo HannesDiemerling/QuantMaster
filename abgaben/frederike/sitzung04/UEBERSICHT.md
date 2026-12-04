@@ -1,6 +1,6 @@
 # Übersicht Gruppe frederike, Sitzung 04
 
-Prüfstand: Version 1 der Sollwerte. Abgaben: 18.
+Prüfstand: Version 1 der Sollwerte. Abgaben: 20.
 
 | Kennziffer | Richtig | Falsch | Fehlt | Nicht lesbar | Freitext | Eingang | Fassung | Konto | Hinweise |
 |---|---:|---:|---:|---:|---|---|---:|---|---|
@@ -22,6 +22,8 @@ Prüfstand: Version 1 der Sollwerte. Abgaben: 18.
 | 831032 | 8 | 4 | 0 | 0 | 1/1 | 04.12.2026, 11:36 | 1 | gumkehr |   |
 | 831033 | 9 | 1 | 0 | 2 | 1/1 | 04.12.2026, 10:39 | 1 | ampfeil |   |
 | 831034 | 9 | 3 | 0 | 0 | 1/1 | 04.12.2026, 11:48 | 1 | BenjaminKaempfer |   |
+| 831039 | 6 | 2 | 4 | 0 | 1/1 | 04.12.2026, 11:49 | 1 | 831039melina | Kennziffer nicht im Stand |
+| 831040 | 6 | 6 | 0 | 0 | 1/1 | 04.12.2026, 11:49 | 1 | Tobiaseckelmann |   |
 
 ## Felder im Überblick
 
@@ -47,21 +49,23 @@ Prüfstand: Version 1 der Sollwerte. Abgaben: 18.
 | 831032 | ✗ | ✗ | ✗ | ✓ | ✗ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | T |
 | 831033 | ✓ | ✗ | ✓ | ✓ | ✓ | ✓ | ✓ | ? | ? | ✓ | ✓ | ✓ | T |
 | 831034 | ✓ | ✓ | ✓ | ✓ | ✓ | ✗ | ✗ | ✓ | ✗ | ✓ | ✓ | ✓ | T |
+| 831039 | – | – | – | – | ✓ | ✓ | ✓ | ✗ | ✓ | ✓ | ✓ | ✗ | T |
+| 831040 | ✗ | ✓ | ✓ | ✓ | ✓ | ✗ | ✗ | ✗ | ✗ | ✗ | ✓ | ✓ | T |
 
 | Feld | Frage | Treffer |
 |---|---|---|
-| S04-1 | r in Deinem eigenen Seed-Datensatz (E&#95;mean × O&#95;mean, 2 Nachkommastell… | 10 von 18 |
-| S04-2 | Gepoolter Effekt (Fisher-z, Random Effects) | 10 von 18 |
-| S04-3 | 95 %-KI des gepoolten Effekts &#91;untere, obere&#93; | 15 von 18 |
-| S04-4 | I² (in %) | 17 von 18 |
-| S04-5 | Modell A: R² | 15 von 18 |
-| S04-6 | Modell A: F | 15 von 18 |
-| S04-7 | Modell A: p | 15 von 18 |
-| S04-8 | Modell A: stärkster Prädiktor (Variable + β) | 8 von 18 |
-| S04-9 | Modell A: größter VIF | 10 von 18 |
-| S04-10 | Modell B: R² | 17 von 18 |
-| S04-11 | Moderation: b der Interaktion E&#95;c &#42; G&#95;c | 17 von 18 |
-| S04-12 | Moderation: p der Interaktion | 17 von 18 |
+| S04-1 | r in Deinem eigenen Seed-Datensatz (E&#95;mean × O&#95;mean, 2 Nachkommastell… | 10 von 20 |
+| S04-2 | Gepoolter Effekt (Fisher-z, Random Effects) | 11 von 20 |
+| S04-3 | 95 %-KI des gepoolten Effekts &#91;untere, obere&#93; | 16 von 20 |
+| S04-4 | I² (in %) | 18 von 20 |
+| S04-5 | Modell A: R² | 17 von 20 |
+| S04-6 | Modell A: F | 16 von 20 |
+| S04-7 | Modell A: p | 16 von 20 |
+| S04-8 | Modell A: stärkster Prädiktor (Variable + β) | 8 von 20 |
+| S04-9 | Modell A: größter VIF | 11 von 20 |
+| S04-10 | Modell B: R² | 18 von 20 |
+| S04-11 | Moderation: b der Interaktion E&#95;c &#42; G&#95;c | 19 von 20 |
+| S04-12 | Moderation: p der Interaktion | 18 von 20 |
 
 ## Details je Kennziffer
 
@@ -435,5 +439,47 @@ Abgegebene Werte je Feld, so wie sie verstanden wurden. Ein Klick klappt die Zei
 | S04-11 | Moderation: b der Interaktion E&#95;c &#42; G&#95;c | 0.01 | ✓ richtig |
 | S04-12 | Moderation: p der Interaktion | 0.890 | ✓ richtig |
 | S04-13 | Ein Satz: Warum findet Modell B (fast) nichts? | Die Power/Stichprobe ist nicht groß genug um Interaktionseffekte zu bekräftigen | liest Deine Lehrperson |
+
+</details>
+
+<details><summary><b>831039</b>: 6 von 12 richtig</summary>
+
+| Feld | Frage | Abgabe | Ergebnis |
+|---|---|---|---|
+| S04-1 | r in Deinem eigenen Seed-Datensatz (E&#95;mean × O&#95;mean, 2 Nach… |   | – fehlt |
+| S04-2 | Gepoolter Effekt (Fisher-z, Random Effects) |   | – fehlt |
+| S04-3 | 95 %-KI des gepoolten Effekts &#91;untere, obere&#93; |   | – fehlt |
+| S04-4 | I² (in %) |   | – fehlt |
+| S04-5 | Modell A: R² | 0.13 | ✓ richtig |
+| S04-6 | Modell A: F | 3.98 | ✓ richtig |
+| S04-7 | Modell A: p | 0.005 | ✓ richtig |
+| S04-8 | Modell A: stärkster Prädiktor (Variable + β) | E 0.33 | ✗ falsch |
+| S04-9 | Modell A: größter VIF | 1.43 | ✓ richtig |
+| S04-10 | Modell B: R² | 0.02 | ✓ richtig |
+| S04-11 | Moderation: b der Interaktion E&#95;c &#42; G&#95;c | 0.01 | ✓ richtig |
+| S04-12 | Moderation: p der Interaktion | 0.384 | ✗ falsch |
+| S04-13 | Ein Satz: Warum findet Modell B (fast) nichts? | zu geringe power weil für interaktionseffekte stichprobenumfang zu gering ist | liest Deine Lehrperson |
+
+- Deine Kennziffer finde ich nicht im Stand Deiner Gruppe. Für die Aufgabe zu Deinem eigenen Datensatz gehe ich deshalb von Datensatz 9 aus (letzte Ziffer Deiner Kennziffer). Hast Du einen anderen bearbeitet, sag Deiner Lehrperson Bescheid.
+
+</details>
+
+<details><summary><b>831040</b>: 6 von 12 richtig</summary>
+
+| Feld | Frage | Abgabe | Ergebnis |
+|---|---|---|---|
+| S04-1 | r in Deinem eigenen Seed-Datensatz (E&#95;mean × O&#95;mean, 2 Nach… | 0.43 | ✗ falsch |
+| S04-2 | Gepoolter Effekt (Fisher-z, Random Effects) | 0.32 | ✓ richtig |
+| S04-3 | 95 %-KI des gepoolten Effekts &#91;untere, obere&#93; | &#91;0.02, 0.62&#93; | ✓ richtig |
+| S04-4 | I² (in %) | 27.3 | ✓ richtig |
+| S04-5 | Modell A: R² | 0.14 | ✓ richtig |
+| S04-6 | Modell A: F | 0.33 | ✗ falsch |
+| S04-7 | Modell A: p | 0.853 | ✗ falsch |
+| S04-8 | Modell A: stärkster Prädiktor (Variable + β) | O 0.10 | ✗ falsch |
+| S04-9 | Modell A: größter VIF | 2.02 | ✗ falsch |
+| S04-10 | Modell B: R² | 0.22 | ✗ falsch |
+| S04-11 | Moderation: b der Interaktion E&#95;c &#42; G&#95;c | 0.01 | ✓ richtig |
+| S04-12 | Moderation: p der Interaktion | 0.889 | ✓ richtig |
+| S04-13 | Ein Satz: Warum findet Modell B (fast) nichts? | Power ist nicht groß genug. | liest Deine Lehrperson |
 
 </details>

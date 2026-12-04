@@ -1,0 +1,38 @@
+# Rückmeldung zu Deiner Abgabe
+
+**Gruppe:** frederike  
+**Sitzung:** 04  
+**Kennziffer:** 831039  
+**Eingegangen:** 04.12.2026, 11:49  
+**Fassung:** 1  
+**Eingestellt von:** 831039melina  
+**Prüfstand:** Version 1
+
+**6 von 12 prüfbaren Feldern sind richtig.** Zum Korrigieren öffnest Du Deine Datei im Ordner, klickst oben rechts auf das Stift-Symbol, änderst die Werte und klickst auf *Commit changes*. Die Rückmeldung wird dann neu erzeugt.
+
+| Feld | Frage | Deine Antwort (so verstanden) | Ergebnis |
+|---|---|---|---|
+| S04-1 | r in Deinem eigenen Seed-Datensatz (E&#95;mean × O&#95;mean, 2 Nachkommastellen) |   | – fehlt |
+| S04-2 | Gepoolter Effekt (Fisher-z, Random Effects) |   | – fehlt |
+| S04-3 | 95 %-KI des gepoolten Effekts &#91;untere, obere&#93; |   | – fehlt |
+| S04-4 | I² (in %) |   | – fehlt |
+| S04-5 | Modell A: R² | 0.13 | ✓ richtig |
+| S04-6 | Modell A: F | 3.98 | ✓ richtig |
+| S04-7 | Modell A: p | 0.005 | ✓ richtig |
+| S04-8 | Modell A: stärkster Prädiktor (Variable + β) | E 0.33 | ✗ falsch · Der Name passt nicht. Variable und standardisiertes β angeben. |
+| S04-9 | Modell A: größter VIF | 1.43 | ✓ richtig |
+| S04-10 | Modell B: R² | 0.02 | ✓ richtig |
+| S04-11 | Moderation: b der Interaktion E&#95;c &#42; G&#95;c | 0.01 | ✓ richtig |
+| S04-12 | Moderation: p der Interaktion | 0.384 | ✗ falsch · Interaktion aus den zentrierten Spalten E&#95;c und G&#95;c? |
+
+~ zählt nicht in die Trefferzahl, ? heißt, dass ich die Antwort nicht als Zahl lesen konnte.
+
+## Das liest Deine Lehrperson
+
+**S04-13** Ein Satz: Warum findet Modell B (fast) nichts?
+
+> zu geringe power weil für interaktionseffekte stichprobenumfang zu gering ist
+
+## Hinweise
+
+- Deine Kennziffer finde ich nicht im Stand Deiner Gruppe. Für die Aufgabe zu Deinem eigenen Datensatz gehe ich deshalb von Datensatz 9 aus (letzte Ziffer Deiner Kennziffer). Hast Du einen anderen bearbeitet, sag Deiner Lehrperson Bescheid.
