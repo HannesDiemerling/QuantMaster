@@ -1,0 +1,13 @@
+S04-1 r in Deinem eigenen Seed-Datensatz (E_mean × O_mean, 2 Nachkommastellen): 0.535
+S04-2 Gepoolter Effekt (Fisher-z, Random Effects): z= .597 se= .333
+S04-3 95 %-KI des gepoolten Effekts [untere, obere]: .310, lower: .025 upper:.549
+S04-4 I² (in %): 27.297
+S04-5 Modell A: R²: 0.360
+S04-6 Modell A: F: 3.980
+S04-7 Modell A: p: .005
+S04-8 Modell A: stärkster Prädiktor (Variable + β): G_mean 0.32
+S04-9 Modell A: größter VIF: 1.428= O_mean
+S04-10 Modell B: R²: 0.022
+S04-11 Moderation: b der Interaktion E_c * G_c: 0.01088
+S04-12 Moderation: p der Interaktion: .889
+S04-13 Ein Satz: Warum findet Modell B (fast) nichts? Weil es in den Daten kein Zusammenhang zwischen Alter, Bildungsgrad oder Geschlecht und den Persönlichkeitsvariablen gibt  
