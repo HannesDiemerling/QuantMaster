@@ -1,6 +1,6 @@
 # Übersicht Gruppe frederike, Sitzung 04
 
-Prüfstand: Version 1 der Sollwerte. Abgaben: 12.
+Prüfstand: Version 1 der Sollwerte. Abgaben: 13.
 
 | Kennziffer | Richtig | Falsch | Fehlt | Nicht lesbar | Freitext | Eingang | Fassung | Konto | Hinweise |
 |---|---:|---:|---:|---:|---|---|---:|---|---|
@@ -10,6 +10,7 @@ Prüfstand: Version 1 der Sollwerte. Abgaben: 12.
 | 831011 | 11 | 0 | 0 | 1 | 1/1 | 04.12.2026, 10:48 | 1 | amelieawhmu |   |
 | 831019 | 11 | 1 | 0 | 0 | 1/1 | 04.12.2026, 10:43 | 1 | Lehrperson | Kennziffer nicht im Stand |
 | 831020 | 10 | 2 | 0 | 0 | 1/1 | 04.12.2026, 10:47 | 1 | michellekhl |   |
+| 831023 | 8 | 4 | 0 | 0 | 1/1 | 04.12.2026, 11:08 | 1 | Lene26 |   |
 | 831024 | 4 | 8 | 0 | 0 | 1/1 | 04.12.2026, 10:45 | 1 | larapff |   |
 | 831025 | 9 | 1 | 0 | 2 | 1/1 | 04.12.2026, 10:39 | 1 | luise2205 |   |
 | 831027 | 8 | 2 | 0 | 2 | 1/1 | 04.12.2026, 10:39 | 1 | annarcw |   |
@@ -29,6 +30,7 @@ Prüfstand: Version 1 der Sollwerte. Abgaben: 12.
 | 831011 | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ? | ✓ | ✓ | ✓ | ✓ | T |
 | 831019 | ✗ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | T |
 | 831020 | ✗ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✗ | ✓ | ✓ | ✓ | ✓ | T |
+| 831023 | ✓ | ✗ | ✓ | ✓ | ✓ | ✗ | ✗ | ✓ | ✗ | ✓ | ✓ | ✓ | T |
 | 831024 | ✗ | ✓ | ✓ | ✓ | ✓ | ✗ | ✗ | ✗ | ✗ | ✗ | ✗ | ✗ | T |
 | 831025 | ✓ | ✗ | ✓ | ✓ | ✓ | ✓ | ✓ | ? | ? | ✓ | ✓ | ✓ | T |
 | 831027 | ✗ | ✗ | ✓ | ✓ | ✓ | ✓ | ✓ | ? | ? | ✓ | ✓ | ✓ | T |
@@ -38,18 +40,18 @@ Prüfstand: Version 1 der Sollwerte. Abgaben: 12.
 
 | Feld | Frage | Treffer |
 |---|---|---|
-| S04-1 | r in Deinem eigenen Seed-Datensatz (E&#95;mean × O&#95;mean, 2 Nachkommastell… | 6 von 12 |
-| S04-2 | Gepoolter Effekt (Fisher-z, Random Effects) | 8 von 12 |
-| S04-3 | 95 %-KI des gepoolten Effekts &#91;untere, obere&#93; | 12 von 12 |
-| S04-4 | I² (in %) | 12 von 12 |
-| S04-5 | Modell A: R² | 12 von 12 |
-| S04-6 | Modell A: F | 11 von 12 |
-| S04-7 | Modell A: p | 11 von 12 |
-| S04-8 | Modell A: stärkster Prädiktor (Variable + β) | 4 von 12 |
-| S04-9 | Modell A: größter VIF | 6 von 12 |
-| S04-10 | Modell B: R² | 11 von 12 |
-| S04-11 | Moderation: b der Interaktion E&#95;c &#42; G&#95;c | 11 von 12 |
-| S04-12 | Moderation: p der Interaktion | 11 von 12 |
+| S04-1 | r in Deinem eigenen Seed-Datensatz (E&#95;mean × O&#95;mean, 2 Nachkommastell… | 7 von 13 |
+| S04-2 | Gepoolter Effekt (Fisher-z, Random Effects) | 8 von 13 |
+| S04-3 | 95 %-KI des gepoolten Effekts &#91;untere, obere&#93; | 13 von 13 |
+| S04-4 | I² (in %) | 13 von 13 |
+| S04-5 | Modell A: R² | 13 von 13 |
+| S04-6 | Modell A: F | 11 von 13 |
+| S04-7 | Modell A: p | 11 von 13 |
+| S04-8 | Modell A: stärkster Prädiktor (Variable + β) | 5 von 13 |
+| S04-9 | Modell A: größter VIF | 6 von 13 |
+| S04-10 | Modell B: R² | 12 von 13 |
+| S04-11 | Moderation: b der Interaktion E&#95;c &#42; G&#95;c | 12 von 13 |
+| S04-12 | Moderation: p der Interaktion | 12 von 13 |
 
 ## Details je Kennziffer
 
@@ -179,6 +181,26 @@ Abgegebene Werte je Feld, so wie sie verstanden wurden. Ein Klick klappt die Zei
 | S04-11 | Moderation: b der Interaktion E&#95;c &#42; G&#95;c | 0.01 | ✓ richtig |
 | S04-12 | Moderation: p der Interaktion | 0.889 | ✓ richtig |
 | S04-13 | Ein Satz: Warum findet Modell B (fast) nichts? | Weil der p-Wert nicht signifikant ist | liest Deine Lehrperson |
+
+</details>
+
+<details><summary><b>831023</b>: 8 von 12 richtig</summary>
+
+| Feld | Frage | Abgabe | Ergebnis |
+|---|---|---|---|
+| S04-1 | r in Deinem eigenen Seed-Datensatz (E&#95;mean × O&#95;mean, 2 Nach… | 0.02 | ✓ richtig |
+| S04-2 | Gepoolter Effekt (Fisher-z, Random Effects) | 0.60 | ✗ falsch |
+| S04-3 | 95 %-KI des gepoolten Effekts &#91;untere, obere&#93; | &#91;0.03, 0.62&#93; | ✓ richtig |
+| S04-4 | I² (in %) | 27.3 | ✓ richtig |
+| S04-5 | Modell A: R² | 0.12 | ✓ richtig |
+| S04-6 | Modell A: F | 1.69 | ✗ falsch |
+| S04-7 | Modell A: p | 0.112 | ✗ falsch |
+| S04-8 | Modell A: stärkster Prädiktor (Variable + β) | G 0.32 | ✓ richtig |
+| S04-9 | Modell A: größter VIF | 1.20 | ✗ falsch |
+| S04-10 | Modell B: R² | 0.01 | ✓ richtig |
+| S04-11 | Moderation: b der Interaktion E&#95;c &#42; G&#95;c | 0.01 | ✓ richtig |
+| S04-12 | Moderation: p der Interaktion | 0.889 | ✓ richtig |
+| S04-13 | Ein Satz: Warum findet Modell B (fast) nichts? | Weil in den Daten kein Zusammenhang zwischen Alter, Bildungsgrad oder Geschlecht und den Persönlichkeitsvariablen angelegt ist. | liest Deine Lehrperson |
 
 </details>
 
