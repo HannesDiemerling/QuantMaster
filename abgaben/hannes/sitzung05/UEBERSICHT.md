@@ -1,12 +1,14 @@
 # Übersicht Gruppe hannes, Sitzung 05
 
-Prüfstand: Version 1 der Sollwerte. Abgaben: 14.
+Prüfstand: Version 1 der Sollwerte. Abgaben: 16.
 
 | Kennziffer | Richtig | Falsch | Fehlt | Nicht lesbar | Freitext | Eingang | Fassung | Konto | Hinweise |
 |---|---:|---:|---:|---:|---|---|---:|---|---|
 | 1003 | 4 | 0 | 0 | 0 | 1/1 | 02.12.2026, 11:14 | 1 | theresaschwanebeck | über Konto zugeordnet zu 261831003 |
 | 261831001 | 4 | 0 | 0 | 0 | 1/1 | 02.12.2026, 11:19 | 1 | NadineRittmeier |   |
 | 261831002 | 4 | 0 | 0 | 0 | 1/1 | 02.12.2026, 11:14 | 1 | Clara Rummler |   |
+| 261831006 | 4 | 0 | 0 | 0 | 1/1 | 07.12.2026, 10:31 (nach dem Sitzungstag) | 1 | MariaZimara |   |
+| 261831012 | 4 | 0 | 0 | 0 | 1/1 | 07.12.2026, 10:31 (nach dem Sitzungstag) | 1 | kemismudzinski |   |
 | 261831013 | 4 | 0 | 0 | 0 | 1/1 | 02.12.2026, 11:02 | 1 | MiriamLebert |   |
 | 261831031 | 4 | 0 | 0 | 0 | 1/1 | 02.12.2026, 11:19 | 2 | janinakilian |   |
 | 261831037 | 4 | 0 | 0 | 0 | 1/1 | 02.12.2026, 12:22 | 1 | lisasophierabe |   |
@@ -28,6 +30,8 @@ Prüfstand: Version 1 der Sollwerte. Abgaben: 14.
 | 1003 | ✓ | ✓ | ✓ | ✓ | ~ | T |
 | 261831001 | ✓ | ✓ | ✓ | ✓ | ~ | T |
 | 261831002 | ✓ | ✓ | ✓ | ✓ | ~ | T |
+| 261831006 | ✓ | ✓ | ✓ | ✓ | ~ | T |
+| 261831012 | ✓ | ✓ | ✓ | ✓ | ~ | T |
 | 261831013 | ✓ | ✓ | ✓ | ✓ | ~ | T |
 | 261831031 | ✓ | ✓ | ✓ | ✓ | ~ | T |
 | 261831037 | ✓ | ✓ | ✓ | ✓ | ~ | T |
@@ -42,10 +46,10 @@ Prüfstand: Version 1 der Sollwerte. Abgaben: 14.
 
 | Feld | Frage | Treffer |
 |---|---|---|
-| S05-1 | Mixed Model: fester Effekt E&#95;mean (3 Nachkommastellen) | 12 von 14 |
-| S05-2 | Mixed Model: Varianz quelle&#95;datensatz (3 Nachkommastellen) | 14 von 14 |
-| S05-3 | Mixed Model: ICC, selbst berechnet (3 Nachkommastellen) | 14 von 14 |
-| S05-4 | KMO (Overall MSA) | 14 von 14 |
+| S05-1 | Mixed Model: fester Effekt E&#95;mean (3 Nachkommastellen) | 14 von 16 |
+| S05-2 | Mixed Model: Varianz quelle&#95;datensatz (3 Nachkommastellen) | 16 von 16 |
+| S05-3 | Mixed Model: ICC, selbst berechnet (3 Nachkommastellen) | 16 von 16 |
+| S05-4 | KMO (Overall MSA) | 16 von 16 |
 
 ## Details je Kennziffer
 
@@ -89,6 +93,32 @@ Abgegebene Werte je Feld, so wie sie verstanden wurden. Ein Klick klappt die Zei
 | S05-4 | KMO (Overall MSA) | 0.72 | ✓ richtig |
 | S05-5 | Anzahl Faktoren, die JASP vorschlägt | 3 | ~ plausibel |
 | S05-6 | Laden die vier E-Items gemeinsam auf einem Faktor? (ja/nein) | ja | liest Deine Lehrperson |
+
+</details>
+
+<details><summary><b>261831006</b>: 4 von 4 richtig</summary>
+
+| Feld | Frage | Abgabe | Ergebnis |
+|---|---|---|---|
+| S05-1 | Mixed Model: fester Effekt E&#95;mean (3 Nachkommastellen) | 0.219 | ✓ richtig |
+| S05-2 | Mixed Model: Varianz quelle&#95;datensatz (3 Nachkommastellen) | 0.003 | ✓ richtig |
+| S05-3 | Mixed Model: ICC, selbst berechnet (3 Nachkommastellen) | 0.003 | ✓ richtig |
+| S05-4 | KMO (Overall MSA) | 0.72 | ✓ richtig |
+| S05-5 | Anzahl Faktoren, die JASP vorschlägt | 3 | ~ plausibel |
+| S05-6 | Laden die vier E-Items gemeinsam auf einem Faktor? (ja/nein) | Ja | liest Deine Lehrperson |
+
+</details>
+
+<details><summary><b>261831012</b>: 4 von 4 richtig</summary>
+
+| Feld | Frage | Abgabe | Ergebnis |
+|---|---|---|---|
+| S05-1 | Mixed Model: fester Effekt E&#95;mean (3 Nachkommastellen) | 0.219 | ✓ richtig |
+| S05-2 | Mixed Model: Varianz quelle&#95;datensatz (3 Nachkommastellen) | 0.003 | ✓ richtig |
+| S05-3 | Mixed Model: ICC, selbst berechnet (3 Nachkommastellen) | 0.003 | ✓ richtig |
+| S05-4 | KMO (Overall MSA) | 0.72 | ✓ richtig |
+| S05-5 | Anzahl Faktoren, die JASP vorschlägt | 3 | ~ plausibel |
+| S05-6 | Laden die vier E-Items gemeinsam auf einem Faktor? (ja/nein) | Ja | liest Deine Lehrperson |
 
 </details>
 
