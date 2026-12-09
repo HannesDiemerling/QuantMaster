@@ -3,8 +3,8 @@
 **Gruppe:** hannes  
 **Sitzung:** 07  
 **Kennziffer:** 261831001  
-**Eingegangen:** 09.12.2026, 11:35  
-**Fassung:** 1  
+**Eingegangen:** 09.12.2026, 11:37  
+**Fassung:** 2  
 **Eingestellt von:** NadineRittmeier  
 **Prüfstand:** Version 1
 
@@ -12,7 +12,7 @@
 
 | Feld | Frage | Deine Antwort (so verstanden) | Ergebnis |
 |---|---|---|---|
-| S07-1 | BFI-Item mit den meisten fehlenden Werten (Item + Anzahl) | BFI-20; 2 fehlende Werte | ? nicht lesbar · Hier braucht es beides: den Namen und die Zahl. Item und Anzahl angeben, zum Beispiel: BFI&#95;05 3 |
+| S07-1 | BFI-Item mit den meisten fehlenden Werten (Item + Anzahl) | BFI&#95;20 2 | ✗ falsch · Der Name passt nicht. Item und Anzahl angeben, zum Beispiel: BFI&#95;05 3 |
 | S07-3 | Nötiges N pro Gruppe: d = 0.5, Power .80, α = .05, zweiseitig | 64 | ✓ richtig |
 | S07-4 | Nötiges N pro Gruppe: d = 0.3, sonst gleich | 176 | ✓ richtig |
 | S07-5 | Power bei n = 30 pro Gruppe und d = 0.5 (als Anteil zwischen 0 und 1) | 0.48 | ✓ richtig |
