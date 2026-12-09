@@ -1,0 +1,10 @@
+S07-1 BFI-Item mit den meisten fehlenden Werten (Item + Anzahl): BFI-20; 2 fehlende Werte
+S07-2 Stichprobe in 2–3 Sätzen: Wer ist drin, welche (mind. zwei) Bias-Typen sind relevant? Die Ausgaben beschreiben 120 Personen im Alter von 19 bis 67 Jahren (M = 29,23) mit Bildungsabschlüssen von Hauptschulabschluss bis Promotion; die Daten stammen aus zehn bezeichneten Datensatzquellen. Rekrutierungsweg und Geschlechterverteilung sind nicht angegeben, daher lässt sich die Repräsentativität nicht beurteilen. Relevante mögliche Verzerrungen sind Selektionsbias (wer in die Stichprobe bzw. die Datensatzquellen gelangte) und Missing-Data-/Nonresponse-Bias (z. B. fehlende Angaben zu Alter, Geschlecht und BFI_20).
+S07-3 Nötiges N pro Gruppe: d = 0.5, Power .80, α = .05, zweiseitig: 64 
+S07-4 Nötiges N pro Gruppe: d = 0.3, sonst gleich: 176
+S07-5 Power bei n = 30 pro Gruppe und d = 0.5 (als Anteil zwischen 0 und 1): 0,48
+S07-6 A1: F(df1, df2): F(5,111)=0,76
+S07-7 A1: p: 0,58
+S07-8 A1: η²: 0,03
+S07-9 A1: p des Levene-Tests: 0,29
+S07-10 A3: p: 0,09
