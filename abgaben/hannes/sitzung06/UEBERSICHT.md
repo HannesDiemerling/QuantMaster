@@ -1,9 +1,10 @@
 # Übersicht Gruppe hannes, Sitzung 06
 
-Prüfstand: Version 1 der Sollwerte. Abgaben: 10.
+Prüfstand: Version 1 der Sollwerte. Abgaben: 11.
 
 | Kennziffer | Richtig | Falsch | Fehlt | Nicht lesbar | Freitext | Eingang | Fassung | Konto | Hinweise |
 |---|---:|---:|---:|---:|---|---|---:|---|---|
+| 261831001 | 7 | 1 | 0 | 0 | 1/1 | 09.12.2026, 11:24 | 1 | NadineRittmeier |   |
 | 261831002 | 8 | 0 | 0 | 0 | 1/1 | 09.12.2026, 11:22 | 1 | Clara Rummler |   |
 | 261831013 | 8 | 0 | 0 | 0 | 1/1 | 02.12.2026, 11:50 | 1 | MiriamLebert |   |
 | 261831031 | 8 | 0 | 0 | 0 | 1/1 | 09.12.2026, 11:19 | 3 | janinakilian |   |
@@ -21,6 +22,7 @@ Prüfstand: Version 1 der Sollwerte. Abgaben: 10.
 
 | Kennziffer | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 |
 |---|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
+| 261831001 | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✗ | T |
 | 261831002 | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | T |
 | 261831013 | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | T |
 | 261831031 | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | T |
@@ -34,18 +36,34 @@ Prüfstand: Version 1 der Sollwerte. Abgaben: 10.
 
 | Feld | Frage | Treffer |
 |---|---|---|
-| S06-1 | CFA: χ² | 9 von 10 |
-| S06-2 | CFA: df | 10 von 10 |
-| S06-3 | CFA: CFI | 10 von 10 |
-| S06-4 | CFA: RMSEA | 10 von 10 |
-| S06-5 | Mediation: indirekter Effekt (3 Nachkommastellen) | 10 von 10 |
-| S06-6 | Mediation: 95 %-Bootstrap-KI &#91;untere, obere&#93; | 9 von 10 |
-| S06-7 | Mediation: Enthält das 95 %-KI die 0? (ja/nein) | 10 von 10 |
-| S06-8 | Mediation: direkter Effekt c' (3 Nachkommastellen) | 10 von 10 |
+| S06-1 | CFA: χ² | 10 von 11 |
+| S06-2 | CFA: df | 11 von 11 |
+| S06-3 | CFA: CFI | 11 von 11 |
+| S06-4 | CFA: RMSEA | 11 von 11 |
+| S06-5 | Mediation: indirekter Effekt (3 Nachkommastellen) | 11 von 11 |
+| S06-6 | Mediation: 95 %-Bootstrap-KI &#91;untere, obere&#93; | 10 von 11 |
+| S06-7 | Mediation: Enthält das 95 %-KI die 0? (ja/nein) | 11 von 11 |
+| S06-8 | Mediation: direkter Effekt c' (3 Nachkommastellen) | 10 von 11 |
 
 ## Details je Kennziffer
 
 Abgegebene Werte je Feld, so wie sie verstanden wurden. Ein Klick klappt die Zeile auf.
+
+<details><summary><b>261831001</b>: 7 von 8 richtig</summary>
+
+| Feld | Frage | Abgabe | Ergebnis |
+|---|---|---|---|
+| S06-1 | CFA: χ² | 264.08 | ✓ richtig |
+| S06-2 | CFA: df | 179 | ✓ richtig |
+| S06-3 | CFA: CFI | 0.84 | ✓ richtig |
+| S06-4 | CFA: RMSEA | 0.06 | ✓ richtig |
+| S06-5 | Mediation: indirekter Effekt (3 Nachkommastellen) | 0.030 | ✓ richtig |
+| S06-6 | Mediation: 95 %-Bootstrap-KI &#91;untere, obere&#93; | &#91;-0.020, 0.100&#93; | ✓ richtig |
+| S06-7 | Mediation: Enthält das 95 %-KI die 0? (ja/nein) | ja | ✓ richtig |
+| S06-8 | Mediation: direkter Effekt c' (3 Nachkommastellen) | 0.370 | ✗ falsch |
+| S06-9 | Ein Satz: Was hat der Bootstrap hier gemacht? | Durch wiederholtes Ziehen von Stichproben mit Zurücklegen schätzt der Bootstrap die Verteilung des indirekten Effekts und draus sein Konfidenzintervall | liest Deine Lehrperson |
+
+</details>
 
 <details><summary><b>261831002</b>: 8 von 8 richtig</summary>
 
