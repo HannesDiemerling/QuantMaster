@@ -8,7 +8,7 @@ Prüfstand: Version 1 der Sollwerte. Abgaben: 5.
 | 31005 | 9 | 0 | 0 | 0 | 1/1 | 03.12.2026, 12:51 | 1 | claudiabirkle | über Konto zugeordnet zu 261831005 |
 | 31009 | 9 | 0 | 0 | 0 | 1/1 | 03.12.2026, 12:51 | 1 | mialudwig |   |
 | 831007 | 8 | 0 | 0 | 1 | 1/1 | 09.12.2026, 11:14 | 1 | chiaralorenzhmu07 |   |
-| 831015 | 9 | 0 | 0 | 0 | 1/1 | 09.12.2026, 11:22 | 2 | Mrmcmg | über Konto zugeordnet zu 31015 |
+| 831015 | 9 | 0 | 0 | 0 | 1/1 | 09.12.2026, 11:23 | 3 | Mrmcmg | über Konto zugeordnet zu 31015 |
 
 ## Felder im Überblick
 
