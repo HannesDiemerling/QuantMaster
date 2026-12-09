@@ -5,11 +5,11 @@ Prüfstand: Version 1 der Sollwerte. Abgaben: 7.
 | Kennziffer | Richtig | Falsch | Fehlt | Nicht lesbar | Freitext | Eingang | Fassung | Konto | Hinweise |
 |---|---:|---:|---:|---:|---|---|---:|---|---|
 | 261831001 | 8 | 1 | 0 | 0 | 1/1 | 09.12.2026, 11:37 | 2 | NadineRittmeier |   |
-| 261831013 | 8 | 0 | 0 | 1 | 1/1 | 09.12.2026, 11:13 | 1 | MiriamLebert |   |
+| 261831013 | 9 | 0 | 0 | 0 | 1/1 | 09.12.2026, 11:38 | 2 | MiriamLebert |   |
 | 31005 | 9 | 0 | 0 | 0 | 1/1 | 03.12.2026, 12:51 | 1 | claudiabirkle | über Konto zugeordnet zu 261831005 |
 | 31009 | 9 | 0 | 0 | 0 | 1/1 | 03.12.2026, 12:51 | 1 | mialudwig |   |
 | 31014 | 8 | 0 | 0 | 1 | 1/1 | 09.12.2026, 11:25 | 1 | la03-m | über Konto zugeordnet zu 261831014 |
-| 831007 | 8 | 0 | 0 | 1 | 1/1 | 09.12.2026, 11:14 | 1 | chiaralorenzhmu07 |   |
+| 831007 | 9 | 0 | 0 | 0 | 1/1 | 09.12.2026, 11:38 | 2 | chiaralorenzhmu07 |   |
 | 831015 | 9 | 0 | 0 | 0 | 1/1 | 09.12.2026, 11:23 | 3 | Mrmcmg | über Konto zugeordnet zu 31015 |
 
 ## Felder im Überblick
@@ -19,11 +19,11 @@ Prüfstand: Version 1 der Sollwerte. Abgaben: 7.
 | Kennziffer | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 |
 |---|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
 | 261831001 | ✗ | T | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
-| 261831013 | ✓ | T | ✓ | ✓ | ✓ | ? | ✓ | ✓ | ✓ | ✓ |
+| 261831013 | ✓ | T | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | 31005 | ✓ | T | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | 31009 | ✓ | T | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | 31014 | ✓ | T | ✓ | ✓ | ✓ | ? | ✓ | ✓ | ✓ | ✓ |
-| 831007 | ✓ | T | ✓ | ✓ | ✓ | ? | ✓ | ✓ | ✓ | ✓ |
+| 831007 | ✓ | T | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | 831015 | ✓ | T | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 
 | Feld | Frage | Treffer |
@@ -32,7 +32,7 @@ Prüfstand: Version 1 der Sollwerte. Abgaben: 7.
 | S07-3 | Nötiges N pro Gruppe: d = 0.5, Power .80, α = .05, zweiseitig | 7 von 7 |
 | S07-4 | Nötiges N pro Gruppe: d = 0.3, sonst gleich | 7 von 7 |
 | S07-5 | Power bei n = 30 pro Gruppe und d = 0.5 (als Anteil zwischen 0 und 1) | 7 von 7 |
-| S07-6 | A1: F(df1, df2) | 4 von 7 |
+| S07-6 | A1: F(df1, df2) | 6 von 7 |
 | S07-7 | A1: p | 7 von 7 |
 | S07-8 | A1: η² | 7 von 7 |
 | S07-9 | A1: p des Levene-Tests | 7 von 7 |
@@ -59,7 +59,7 @@ Abgegebene Werte je Feld, so wie sie verstanden wurden. Ein Klick klappt die Zei
 
 </details>
 
-<details><summary><b>261831013</b>: 8 von 9 richtig</summary>
+<details><summary><b>261831013</b>: 9 von 9 richtig</summary>
 
 | Feld | Frage | Abgabe | Ergebnis |
 |---|---|---|---|
@@ -68,7 +68,7 @@ Abgegebene Werte je Feld, so wie sie verstanden wurden. Ein Klick klappt die Zei
 | S07-3 | Nötiges N pro Gruppe: d = 0.5, Power .80, α = .05, zweiseit… | 64 | ✓ richtig |
 | S07-4 | Nötiges N pro Gruppe: d = 0.3, sonst gleich | 176 | ✓ richtig |
 | S07-5 | Power bei n = 30 pro Gruppe und d = 0.5 (als Anteil zwische… | 0.48 | ✓ richtig |
-| S07-6 | A1: F(df1, df2) | 0.76 | ? nicht lesbar |
+| S07-6 | A1: F(df1, df2) | F(5, 111) = 0.76 | ✓ richtig |
 | S07-7 | A1: p | 0.579 | ✓ richtig |
 | S07-8 | A1: η² | 0.03 | ✓ richtig |
 | S07-9 | A1: p des Levene-Tests | 0.290 | ✓ richtig |
@@ -131,7 +131,7 @@ Abgegebene Werte je Feld, so wie sie verstanden wurden. Ein Klick klappt die Zei
 
 </details>
 
-<details><summary><b>831007</b>: 8 von 9 richtig</summary>
+<details><summary><b>831007</b>: 9 von 9 richtig</summary>
 
 | Feld | Frage | Abgabe | Ergebnis |
 |---|---|---|---|
@@ -140,7 +140,7 @@ Abgegebene Werte je Feld, so wie sie verstanden wurden. Ein Klick klappt die Zei
 | S07-3 | Nötiges N pro Gruppe: d = 0.5, Power .80, α = .05, zweiseit… | 64 | ✓ richtig |
 | S07-4 | Nötiges N pro Gruppe: d = 0.3, sonst gleich | 176 | ✓ richtig |
 | S07-5 | Power bei n = 30 pro Gruppe und d = 0.5 (als Anteil zwische… | 0.48 | ✓ richtig |
-| S07-6 | A1: F(df1, df2) | 0.76 | ? nicht lesbar |
+| S07-6 | A1: F(df1, df2) | F(5, 111) = 0.76 | ✓ richtig |
 | S07-7 | A1: p | 0.579 | ✓ richtig |
 | S07-8 | A1: η² | 0.03 | ✓ richtig |
 | S07-9 | A1: p des Levene-Tests | 0.290 | ✓ richtig |
