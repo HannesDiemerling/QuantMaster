@@ -3,16 +3,16 @@
 **Gruppe:** hannes  
 **Sitzung:** 06  
 **Kennziffer:** 261831031  
-**Eingegangen:** 09.12.2026, 11:13  
-**Fassung:** 2  
+**Eingegangen:** 09.12.2026, 11:19  
+**Fassung:** 3  
 **Eingestellt von:** janinakilian  
 **Prüfstand:** Version 1
 
-**7 von 8 prüfbaren Feldern sind richtig.** Zum Korrigieren öffnest Du Deine Datei im Ordner, klickst oben rechts auf das Stift-Symbol, änderst die Werte und klickst auf *Commit changes*. Die Rückmeldung wird dann neu erzeugt.
+**8 von 8 prüfbaren Feldern sind richtig.** Sehr schön, alles passt. Zum Korrigieren öffnest Du Deine Datei im Ordner, klickst oben rechts auf das Stift-Symbol, änderst die Werte und klickst auf *Commit changes*. Die Rückmeldung wird dann neu erzeugt.
 
 | Feld | Frage | Deine Antwort (so verstanden) | Ergebnis |
 |---|---|---|---|
-| S06-1 | CFA: χ² | 274.76 | ✗ falsch |
+| S06-1 | CFA: χ² | 264.08 | ✓ richtig |
 | S06-2 | CFA: df | 179 | ✓ richtig |
 | S06-3 | CFA: CFI | 0.82 | ✓ richtig |
 | S06-4 | CFA: RMSEA | 0.07 | ✓ richtig |

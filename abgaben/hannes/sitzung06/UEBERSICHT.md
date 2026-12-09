@@ -5,7 +5,7 @@ Prüfstand: Version 1 der Sollwerte. Abgaben: 9.
 | Kennziffer | Richtig | Falsch | Fehlt | Nicht lesbar | Freitext | Eingang | Fassung | Konto | Hinweise |
 |---|---:|---:|---:|---:|---|---|---:|---|---|
 | 261831013 | 8 | 0 | 0 | 0 | 1/1 | 02.12.2026, 11:50 | 1 | MiriamLebert |   |
-| 261831031 | 7 | 1 | 0 | 0 | 1/1 | 09.12.2026, 11:13 | 2 | janinakilian |   |
+| 261831031 | 8 | 0 | 0 | 0 | 1/1 | 09.12.2026, 11:19 | 3 | janinakilian |   |
 | 310 | 8 | 0 | 0 | 0 | 1/1 | 02.12.2026, 12:04 | 1 | Siahmardy | über Konto zugeordnet zu 31030 |
 | 31005 | 8 | 0 | 0 | 0 | 1/1 | 02.12.2026, 12:00 | 1 | claudiabirkle | über Konto zugeordnet zu 261831005 |
 | 31009 | 7 | 1 | 0 | 0 | 1/1 | 02.12.2026, 11:58 | 1 | mialudwig |   |
@@ -21,7 +21,7 @@ Prüfstand: Version 1 der Sollwerte. Abgaben: 9.
 | Kennziffer | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 |
 |---|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
 | 261831013 | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | T |
-| 261831031 | ✗ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | T |
+| 261831031 | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | T |
 | 310 | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | T |
 | 31005 | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | T |
 | 31009 | ✗ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | T |
@@ -32,7 +32,7 @@ Prüfstand: Version 1 der Sollwerte. Abgaben: 9.
 
 | Feld | Frage | Treffer |
 |---|---|---|
-| S06-1 | CFA: χ² | 7 von 9 |
+| S06-1 | CFA: χ² | 8 von 9 |
 | S06-2 | CFA: df | 9 von 9 |
 | S06-3 | CFA: CFI | 9 von 9 |
 | S06-4 | CFA: RMSEA | 9 von 9 |
@@ -61,11 +61,11 @@ Abgegebene Werte je Feld, so wie sie verstanden wurden. Ein Klick klappt die Zei
 
 </details>
 
-<details><summary><b>261831031</b>: 7 von 8 richtig</summary>
+<details><summary><b>261831031</b>: 8 von 8 richtig</summary>
 
 | Feld | Frage | Abgabe | Ergebnis |
 |---|---|---|---|
-| S06-1 | CFA: χ² | 274.76 | ✗ falsch |
+| S06-1 | CFA: χ² | 264.08 | ✓ richtig |
 | S06-2 | CFA: df | 179 | ✓ richtig |
 | S06-3 | CFA: CFI | 0.82 | ✓ richtig |
 | S06-4 | CFA: RMSEA | 0.07 | ✓ richtig |
