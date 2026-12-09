@@ -1,0 +1,10 @@
+S07-1 BFI-Item mit den meisten fehlenden Werten (Item + Anzahl): BFI-17 2
+S07-2 Stichprobe in 2–3 Sätzen: Wer ist drin, welche (mind. zwei) Bias-Typen sind relevant? Überwiegend Frauen (71 %) an der Studie beteiligt. Außerdem wurden hauptsächlich Studierende für die Studie rekrutiert (Selection-Bias). Dadurch ist die Übertragbarkeit der Ergebnisse eingeschränkt.
+S07-3 Nötiges N pro Gruppe: d = 0.5, Power .80, α = .05, zweiseitig: 64
+S07-4 Nötiges N pro Gruppe: d = 0.3, sonst gleich: 173
+S07-5 Power bei n = 30 pro Gruppe und d = 0.5 (als Anteil zwischen 0 und 1): .48
+S07-6 A1: F(df1, df2): F(5;111)
+S07-7 A1: p: .57
+S07-8 A1: η²: .03
+S07-9 A1: p des Levene-Tests: .29
+S07-10 A3: p: .089
