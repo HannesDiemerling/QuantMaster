@@ -3,12 +3,12 @@
 **Gruppe:** hannes  
 **Sitzung:** 06  
 **Kennziffer:** 261831001  
-**Eingegangen:** 09.12.2026, 11:24  
-**Fassung:** 1  
+**Eingegangen:** 09.12.2026, 11:36  
+**Fassung:** 2  
 **Eingestellt von:** NadineRittmeier  
 **Prüfstand:** Version 1
 
-**7 von 8 prüfbaren Feldern sind richtig.** Zum Korrigieren öffnest Du Deine Datei im Ordner, klickst oben rechts auf das Stift-Symbol, änderst die Werte und klickst auf *Commit changes*. Die Rückmeldung wird dann neu erzeugt.
+**8 von 8 prüfbaren Feldern sind richtig.** Sehr schön, alles passt. Zum Korrigieren öffnest Du Deine Datei im Ordner, klickst oben rechts auf das Stift-Symbol, änderst die Werte und klickst auf *Commit changes*. Die Rückmeldung wird dann neu erzeugt.
 
 | Feld | Frage | Deine Antwort (so verstanden) | Ergebnis |
 |---|---|---|---|
@@ -19,7 +19,7 @@
 | S06-5 | Mediation: indirekter Effekt (3 Nachkommastellen) | 0.030 | ✓ richtig |
 | S06-6 | Mediation: 95 %-Bootstrap-KI &#91;untere, obere&#93; | &#91;-0.020, 0.100&#93; | ✓ richtig |
 | S06-7 | Mediation: Enthält das 95 %-KI die 0? (ja/nein) | ja | ✓ richtig |
-| S06-8 | Mediation: direkter Effekt c' (3 Nachkommastellen) | 0.370 | ✗ falsch |
+| S06-8 | Mediation: direkter Effekt c' (3 Nachkommastellen) | 0.365 | ✓ richtig |
 
 ~ zählt nicht in die Trefferzahl, ? heißt, dass ich die Antwort nicht als Zahl lesen konnte.
 
