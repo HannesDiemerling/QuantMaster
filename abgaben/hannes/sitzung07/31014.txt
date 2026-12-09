@@ -1,0 +1,10 @@
+S07-1 BFI-Item mit den meisten fehlenden Werten (Item + Anzahl): BFI_17 + 2 
+S07-2 Stichprobe in 2–3 Sätzen: Wer ist drin, welche (mind. zwei) Bias-Typen sind relevant? Die Stichprobe umfasst 120 Personen (Alter 19-67 Jahre; Mittelwert 29.23; überwiegend weiblich 59.2% und mit mittleren bis höheren Bildungsgrad). Relevant als Bias sind hier soziale Erwünschtheit und Selektions bzw. Non-Response Bias. 
+S07-3 Nötiges N pro Gruppe: d = 0.5, Power .80, α = .05, zweiseitig: 64
+S07-4 Nötiges N pro Gruppe: d = 0.3, sonst gleich: 176
+S07-5 Power bei n = 30 pro Gruppe und d = 0.5 (als Anteil zwischen 0 und 1): 0.4779
+S07-6 A1: F(df1, df2): 0.7615
+S07-7 A1: p: .579
+S07-8 A1: η²: 0.03316 
+S07-9 A1: p des Levene-Tests: .290
+S07-10 A3: p: .089
