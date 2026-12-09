@@ -4,7 +4,7 @@ Prüfstand: Version 1 der Sollwerte. Abgaben: 7.
 
 | Kennziffer | Richtig | Falsch | Fehlt | Nicht lesbar | Freitext | Eingang | Fassung | Konto | Hinweise |
 |---|---:|---:|---:|---:|---|---|---:|---|---|
-| 261831001 | 8 | 1 | 0 | 0 | 1/1 | 09.12.2026, 11:37 | 2 | NadineRittmeier |   |
+| 261831001 | 9 | 0 | 0 | 0 | 1/1 | 09.12.2026, 11:40 | 3 | NadineRittmeier |   |
 | 261831013 | 9 | 0 | 0 | 0 | 1/1 | 09.12.2026, 11:38 | 2 | MiriamLebert |   |
 | 31005 | 9 | 0 | 0 | 0 | 1/1 | 03.12.2026, 12:51 | 1 | claudiabirkle | über Konto zugeordnet zu 261831005 |
 | 31009 | 9 | 0 | 0 | 0 | 1/1 | 03.12.2026, 12:51 | 1 | mialudwig |   |
@@ -18,7 +18,7 @@ Prüfstand: Version 1 der Sollwerte. Abgaben: 7.
 
 | Kennziffer | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 |
 |---|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
-| 261831001 | ✗ | T | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
+| 261831001 | ✓ | T | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | 261831013 | ✓ | T | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | 31005 | ✓ | T | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | 31009 | ✓ | T | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
@@ -28,7 +28,7 @@ Prüfstand: Version 1 der Sollwerte. Abgaben: 7.
 
 | Feld | Frage | Treffer |
 |---|---|---|
-| S07-1 | BFI-Item mit den meisten fehlenden Werten (Item + Anzahl) | 6 von 7 |
+| S07-1 | BFI-Item mit den meisten fehlenden Werten (Item + Anzahl) | 7 von 7 |
 | S07-3 | Nötiges N pro Gruppe: d = 0.5, Power .80, α = .05, zweiseitig | 7 von 7 |
 | S07-4 | Nötiges N pro Gruppe: d = 0.3, sonst gleich | 7 von 7 |
 | S07-5 | Power bei n = 30 pro Gruppe und d = 0.5 (als Anteil zwischen 0 und 1) | 7 von 7 |
@@ -42,11 +42,11 @@ Prüfstand: Version 1 der Sollwerte. Abgaben: 7.
 
 Abgegebene Werte je Feld, so wie sie verstanden wurden. Ein Klick klappt die Zeile auf.
 
-<details><summary><b>261831001</b>: 8 von 9 richtig</summary>
+<details><summary><b>261831001</b>: 9 von 9 richtig</summary>
 
 | Feld | Frage | Abgabe | Ergebnis |
 |---|---|---|---|
-| S07-1 | BFI-Item mit den meisten fehlenden Werten (Item + Anzahl) | BFI&#95;20 2 | ✗ falsch |
+| S07-1 | BFI-Item mit den meisten fehlenden Werten (Item + Anzahl) | BFI&#95;17 2 | ✓ richtig |
 | S07-2 | Stichprobe in 2–3 Sätzen: Wer ist drin, welche (mind. zwei)… | Die Ausgaben beschreiben 120 Personen im Alter von 19 bis 67 Jahren (M = 29,23) mit Bildungsabschlüssen von Hauptschulabschluss bis Promotion; die Daten stammen aus zehn bezeichneten Datensatzquellen… | liest Deine Lehrperson |
 | S07-3 | Nötiges N pro Gruppe: d = 0.5, Power .80, α = .05, zweiseit… | 64 | ✓ richtig |
 | S07-4 | Nötiges N pro Gruppe: d = 0.3, sonst gleich | 176 | ✓ richtig |
