@@ -1,12 +1,13 @@
 # Übersicht Gruppe hannes, Sitzung 07
 
-Prüfstand: Version 1 der Sollwerte. Abgaben: 5.
+Prüfstand: Version 1 der Sollwerte. Abgaben: 6.
 
 | Kennziffer | Richtig | Falsch | Fehlt | Nicht lesbar | Freitext | Eingang | Fassung | Konto | Hinweise |
 |---|---:|---:|---:|---:|---|---|---:|---|---|
 | 261831013 | 8 | 0 | 0 | 1 | 1/1 | 09.12.2026, 11:13 | 1 | MiriamLebert |   |
 | 31005 | 9 | 0 | 0 | 0 | 1/1 | 03.12.2026, 12:51 | 1 | claudiabirkle | über Konto zugeordnet zu 261831005 |
 | 31009 | 9 | 0 | 0 | 0 | 1/1 | 03.12.2026, 12:51 | 1 | mialudwig |   |
+| 31014 | 8 | 0 | 0 | 1 | 1/1 | 09.12.2026, 11:25 | 1 | la03-m | über Konto zugeordnet zu 261831014 |
 | 831007 | 8 | 0 | 0 | 1 | 1/1 | 09.12.2026, 11:14 | 1 | chiaralorenzhmu07 |   |
 | 831015 | 9 | 0 | 0 | 0 | 1/1 | 09.12.2026, 11:23 | 3 | Mrmcmg | über Konto zugeordnet zu 31015 |
 
@@ -19,20 +20,21 @@ Prüfstand: Version 1 der Sollwerte. Abgaben: 5.
 | 261831013 | ✓ | T | ✓ | ✓ | ✓ | ? | ✓ | ✓ | ✓ | ✓ |
 | 31005 | ✓ | T | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | 31009 | ✓ | T | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
+| 31014 | ✓ | T | ✓ | ✓ | ✓ | ? | ✓ | ✓ | ✓ | ✓ |
 | 831007 | ✓ | T | ✓ | ✓ | ✓ | ? | ✓ | ✓ | ✓ | ✓ |
 | 831015 | ✓ | T | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 
 | Feld | Frage | Treffer |
 |---|---|---|
-| S07-1 | BFI-Item mit den meisten fehlenden Werten (Item + Anzahl) | 5 von 5 |
-| S07-3 | Nötiges N pro Gruppe: d = 0.5, Power .80, α = .05, zweiseitig | 5 von 5 |
-| S07-4 | Nötiges N pro Gruppe: d = 0.3, sonst gleich | 5 von 5 |
-| S07-5 | Power bei n = 30 pro Gruppe und d = 0.5 (als Anteil zwischen 0 und 1) | 5 von 5 |
-| S07-6 | A1: F(df1, df2) | 3 von 5 |
-| S07-7 | A1: p | 5 von 5 |
-| S07-8 | A1: η² | 5 von 5 |
-| S07-9 | A1: p des Levene-Tests | 5 von 5 |
-| S07-10 | A3: p | 5 von 5 |
+| S07-1 | BFI-Item mit den meisten fehlenden Werten (Item + Anzahl) | 6 von 6 |
+| S07-3 | Nötiges N pro Gruppe: d = 0.5, Power .80, α = .05, zweiseitig | 6 von 6 |
+| S07-4 | Nötiges N pro Gruppe: d = 0.3, sonst gleich | 6 von 6 |
+| S07-5 | Power bei n = 30 pro Gruppe und d = 0.5 (als Anteil zwischen 0 und 1) | 6 von 6 |
+| S07-6 | A1: F(df1, df2) | 3 von 6 |
+| S07-7 | A1: p | 6 von 6 |
+| S07-8 | A1: η² | 6 von 6 |
+| S07-9 | A1: p des Levene-Tests | 6 von 6 |
+| S07-10 | A3: p | 6 von 6 |
 
 ## Details je Kennziffer
 
@@ -88,6 +90,25 @@ Abgegebene Werte je Feld, so wie sie verstanden wurden. Ein Klick klappt die Zei
 | S07-8 | A1: η² | 0.03 | ✓ richtig |
 | S07-9 | A1: p des Levene-Tests | 0.290 | ✓ richtig |
 | S07-10 | A3: p | 0.089 | ✓ richtig |
+
+</details>
+
+<details><summary><b>31014</b>: 8 von 9 richtig</summary>
+
+| Feld | Frage | Abgabe | Ergebnis |
+|---|---|---|---|
+| S07-1 | BFI-Item mit den meisten fehlenden Werten (Item + Anzahl) | BFI&#95;17 2 | ✓ richtig |
+| S07-2 | Stichprobe in 2–3 Sätzen: Wer ist drin, welche (mind. zwei)… | Die Stichprobe umfasst 120 Personen (Alter 19-67 Jahre; Mittelwert 29.23; überwiegend weiblich 59.2% und mit mittleren bis höheren Bildungsgrad). Relevant als Bias sind hier soziale Erwünschtheit und… | liest Deine Lehrperson |
+| S07-3 | Nötiges N pro Gruppe: d = 0.5, Power .80, α = .05, zweiseit… | 64 | ✓ richtig |
+| S07-4 | Nötiges N pro Gruppe: d = 0.3, sonst gleich | 176 | ✓ richtig |
+| S07-5 | Power bei n = 30 pro Gruppe und d = 0.5 (als Anteil zwische… | 0.48 | ✓ richtig |
+| S07-6 | A1: F(df1, df2) | 0.7615 | ? nicht lesbar |
+| S07-7 | A1: p | 0.579 | ✓ richtig |
+| S07-8 | A1: η² | 0.03 | ✓ richtig |
+| S07-9 | A1: p des Levene-Tests | 0.290 | ✓ richtig |
+| S07-10 | A3: p | 0.089 | ✓ richtig |
+
+- Die Kennziffer im Dateinamen steht nicht im Stand Deiner Gruppe. Über Dein GitHub-Konto gehört zu Dir die Kennziffer 261831014, darüber wurde Deine Abgabe zugeordnet. Du kannst bei Deiner Nummer bleiben.
 
 </details>
 
