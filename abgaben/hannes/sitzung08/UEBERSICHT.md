@@ -4,7 +4,7 @@ Prüfstand: Version 1 der Sollwerte. Abgaben: 1.
 
 | Kennziffer | Richtig | Falsch | Fehlt | Nicht lesbar | Freitext | Eingang | Fassung | Konto | Hinweise |
 |---|---:|---:|---:|---:|---|---|---:|---|---|
-| 261831013 | 7 | 1 | 0 | 0 | 1/1 | 09.12.2026, 11:36 | 1 | MiriamLebert |   |
+| 261831013 | 7 | 1 | 0 | 0 | 1/1 | 09.12.2026, 11:46 | 2 | MiriamLebert |   |
 
 ## Felder im Überblick
 
@@ -34,7 +34,7 @@ Abgegebene Werte je Feld, so wie sie verstanden wurden. Ein Klick klappt die Zei
 | Feld | Frage | Abgabe | Ergebnis |
 |---|---|---|---|
 | S08-1 | Wahrscheinlichkeit für mind. ein falsch-positives Ergebnis … | 0.40 | ✓ richtig |
-| S08-2 | Äquivalenztest G&#95;mean &#126; geschlecht (Grenzen d = ±0.5): p (g… | 0.430 | ✗ falsch |
+| S08-2 | Äquivalenztest G&#95;mean &#126; geschlecht (Grenzen d = ±0.5): p (g… | 0.708 | ✗ falsch |
 | S08-3 | Sind die Gruppen im Sinne des Äquivalenztests äquivalent? (… | nein | ✓ richtig |
 | S08-4 | Bayes-t-Test (G&#95;mean &#126; geschlecht): Median δ | 0.14 | ✓ richtig |
 | S08-5 | Bayes-t-Test: 95 %-Credible-Interval &#91;untere, obere&#93; | &#91;-0.52, 0.23&#93; | ✓ richtig |
