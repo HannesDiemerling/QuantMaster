@@ -1,0 +1,9 @@
+S08-1 Wahrscheinlichkeit für mind. ein falsch-positives Ergebnis bei 10 Tests (α = .05, als Anteil zwischen 0 und 1): 0.401 
+S08-2 Äquivalenztest G_mean ~ geschlecht (Grenzen d = ±0.5): p (größerer der beiden einseitigen Tests): 0.43
+S08-3 Sind die Gruppen im Sinne des Äquivalenztests äquivalent? (ja/nein):Nein
+S08-4 Bayes-t-Test (G_mean ~ geschlecht): Median δ:0.140
+S08-5 Bayes-t-Test: 95 %-Credible-Interval [untere, obere]: [-0.230, 0.517]
+S08-6 Bayes-t-Test: BF10: 0.2805
+S08-7 Bayes-Korrelation (E_mean × O_mean): Median rho (ρ): 0.232
+S08-8 Bayes-Korrelation: 95 %-Credible-Interval [untere, obere]: [0.05671, 0.3982]
+S08-9 Ein Satz: Welche Wahrscheinlichkeitsaussage erlaubt der Posterior, die ein p-Wert nicht erlaubt? Der Posterior erlaubt die direkte Aussage, dass der wahre Korrelationskoeffizient ρ mit 95 % Wahrscheinlichkeit zwischen 0.057 und 0.398 liegt, während ein p-Wert nur angibt, wie wahrscheinlich die Daten (oder extremere) unter Annahme der H₀ wären, und keine Wahrscheinlichkeit für einen Parameter oder eine Hypothese liefert.
