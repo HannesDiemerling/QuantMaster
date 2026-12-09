@@ -1,5 +1,5 @@
-S06-1 CFA: χ²: 751.873
-S06-2 CFA: df: 210
+S06-1 CFA: χ²: 274.761
+S06-2 CFA: df: 179
 S06-3 CFA: CFI: 0.823
 S06-4 CFA: RMSEA: 0.067
 S06-5 Mediation: indirekter Effekt (3 Nachkommastellen): 0.034
