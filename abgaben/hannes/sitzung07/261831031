@@ -1,0 +1,11 @@
+S07-1 BFI-Item mit den meisten fehlenden Werten (Item + Anzahl): BFI-17 + 2
+S07-2 Stichprobe in 2–3 Sätzen: Wer ist drin, welche (mind. zwei) Bias-Typen sind relevant? Selection-Bias und Self-Selection-Bias
+In unserem Datensatz sind hauptsächlich Studierende in ihren zwanzigern und die meisten sind weiblichen geschlechts und haben mindestens einen Bachelorabschluss. Es könnte auch sein, dass es hauptsächlich diese Gruppe ist, da sie eventuell noch Versuchspersonenstunden brauchen und sich deshalb für die Studie angemeldet haben, bzw. die Studie vielleicht auch gar nicht zugänglich war für außeruniversitäre Personen (wie Anzeigen im Sona-System). Hier liegt dann ein Selection-Bias vor sowie ein Self-Selection-Bias
+S07-3 Nötiges N pro Gruppe: d = 0.5, Power .80, α = .05, zweiseitig: 64
+S07-4 Nötiges N pro Gruppe: d = 0.3, sonst gleich: 176
+S07-5 Power bei n = 30 pro Gruppe und d = 0.5 (als Anteil zwischen 0 und 1): 0.478
+S07-6 A1: F(df1, df2): (5, 111)
+S07-7 A1: p: 0.5795
+S07-8 A1: η²: 0.033
+S07-9 A1: p des Levene-Tests: 0.290
+S07-10 A3: p: 0.5011
