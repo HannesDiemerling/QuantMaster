@@ -3,12 +3,12 @@
 **Gruppe:** hannes  
 **Sitzung:** 07  
 **Kennziffer:** 261831031  
-**Eingegangen:** 10.12.2026, 13:27  
-**Fassung:** 2  
+**Eingegangen:** 10.12.2026, 13:29  
+**Fassung:** 3  
 **Eingestellt von:** janinakilian  
 **Prüfstand:** Version 1
 
-**8 von 9 prüfbaren Feldern sind richtig.** Zum Korrigieren öffnest Du Deine Datei im Ordner, klickst oben rechts auf das Stift-Symbol, änderst die Werte und klickst auf *Commit changes*. Die Rückmeldung wird dann neu erzeugt.
+**9 von 9 prüfbaren Feldern sind richtig.** Sehr schön, alles passt. Zum Korrigieren öffnest Du Deine Datei im Ordner, klickst oben rechts auf das Stift-Symbol, änderst die Werte und klickst auf *Commit changes*. Die Rückmeldung wird dann neu erzeugt.
 
 | Feld | Frage | Deine Antwort (so verstanden) | Ergebnis |
 |---|---|---|---|
@@ -20,7 +20,7 @@
 | S07-7 | A1: p | 0.580 | ✓ richtig |
 | S07-8 | A1: η² | 0.03 | ✓ richtig |
 | S07-9 | A1: p des Levene-Tests | 0.290 | ✓ richtig |
-| S07-10 | A3: p | 0.050 | ✗ falsch |
+| S07-10 | A3: p | 0.089 | ✓ richtig |
 
 ~ zählt nicht in die Trefferzahl, ? heißt, dass ich die Antwort nicht als Zahl lesen konnte.
 
